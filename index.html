@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人才資源合作邀請｜市場這麼大，唯有合作拿得下</title>
+<meta name="description" content="188 位人才收錄、81 位核心隊員與顧問師天團、400 多則 YouTube 見證。勾選你欣賞、想合作、想認識的人，組一支屬於你的合作隊伍。">
+<style>
+:root{
+  --ink:#1a1a2e; --ink2:#3c3c55; --gold:#e8b64c; --gold2:#f5d488;
+  --bg:#0d0d1a; --bg2:#14142b; --card:#ffffff; --cream:#faf6ec;
+  --accent:#ff7a59; --teal:#2dd4bf; --violet:#8b7cf6; --line:rgba(232,182,76,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  background:var(--bg); color:#f4f1e8; font-size:22px; line-height:1.65;
+  word-break:keep-all; line-break:strict; overflow-wrap:break-word;
+}
+img{max-width:100%;display:block}
+a{color:var(--gold2)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:84px 0}
+h1{font-size:clamp(40px,7vw,84px);line-height:1.18;font-weight:900;letter-spacing:.02em}
+h2{font-size:clamp(34px,4.6vw,54px);line-height:1.3;font-weight:900}
+h3{font-size:28px;line-height:1.4;font-weight:800}
+.lead{font-size:24px;color:#e9e4d4}
+.kicker{display:inline-block;color:var(--gold);font-weight:800;letter-spacing:.18em;font-size:20px;margin-bottom:14px}
+.gold{color:var(--gold)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold),#d99a2b);color:#221a05;font-weight:900;
+  font-size:22px;padding:16px 34px;border:none;border-radius:999px;cursor:pointer;text-decoration:none;
+  box-shadow:0 10px 28px rgba(232,182,76,.35);transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(232,182,76,.45)}
+.btn.ghost{background:transparent;color:var(--gold2);border:2px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--gold)}
+/* 段落導覽小圓點 */
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:14px}
+.dots a{width:14px;height:14px;border-radius:50%;background:rgba(255,255,255,.28);border:2px solid rgba(255,255,255,.5);display:block}
+.dots a:hover,.dots a.on{background:var(--gold);border-color:var(--gold)}
+@media(max-width:900px){.dots{display:none}}
+/* 第一屏 */
+.hero{position:relative;overflow:hidden;padding:96px 0 72px;
+  background:radial-gradient(900px 520px at 85% -10%,rgba(139,124,246,.4),transparent 60%),
+             radial-gradient(820px 500px at -10% 30%,rgba(255,122,89,.28),transparent 60%),
+             radial-gradient(700px 460px at 55% 115%,rgba(232,182,76,.25),transparent 60%),
+             linear-gradient(180deg,#101024,#0d0d1a)}
+.hero .slogan-sub{margin:26px 0 8px;max-width:900px}
+.hero .slogan-sub strong{color:#fff}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:44px 0 10px}
+.stat{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:20px;padding:24px 20px;min-width:0}
+.stat .num{font-size:clamp(38px,4.4vw,58px);font-weight:900;color:var(--gold);line-height:1.15;white-space:nowrap}
+.stat .lab{font-size:20px;color:#e9e4d4;margin-top:6px}
+.wall{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin:40px 0 8px}
+.wall .tile{border-radius:14px;overflow:hidden;aspect-ratio:1/1;background:#23233f;min-width:0;position:relative}
+.wall .tile img{width:100%;height:100%;object-fit:cover}
+.wall .tile .ini{width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+  font-size:40px;font-weight:900;color:#221a05;background:linear-gradient(135deg,var(--gold2),var(--gold))}
+.wall-cap{font-size:20px;color:#cfc9b8;margin-top:12px}
+.three-q{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.q-card{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));
+  border:1px solid var(--line);border-radius:22px;padding:28px 26px;min-width:0}
+.q-card .q{font-size:32px;font-weight:900;color:#fff}
+.q-card p{font-size:20px;color:#e9e4d4;margin-top:8px}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:44px}
+/* 跑馬燈 */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:#101024;padding:14px 0;white-space:nowrap}
+.marquee .track{display:inline-block;white-space:nowrap;animation:mq 36s linear infinite;font-size:22px;font-weight:800;color:var(--gold2)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* 篩選 */
+.filter-box{background:var(--bg2);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px;margin:36px 0 30px}
+.filter-label{font-size:20px;font-weight:800;color:var(--gold);letter-spacing:.12em;margin:18px 0 10px}
+.filter-label:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-size:20px;font-weight:700;padding:10px 20px;border-radius:999px;cursor:pointer;
+  background:rgba(255,255,255,.07);color:#f4f1e8;border:2px solid rgba(255,255,255,.18);transition:all .15s ease}
+.chip:hover{border-color:var(--gold)}
+.chip.on{background:var(--gold);color:#221a05;border-color:var(--gold)}
+.chip .cnt{font-weight:900}
+.search-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px}
+.search-row input{flex:1 1 280px;min-width:0;font-size:22px;padding:14px 20px;border-radius:14px;
+  border:2px solid rgba(255,255,255,.2);background:#0d0d1a;color:#fff;font-family:inherit}
+.search-row input:focus{outline:none;border-color:var(--gold)}
+.result-line{font-size:20px;color:#cfc9b8;margin-bottom:18px}
+/* 人才卡（白底，明確墨色） */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pcard{background:var(--card);color:var(--ink);border-radius:24px;overflow:hidden;min-width:0;
+  display:flex;flex-direction:column;box-shadow:0 14px 34px rgba(0,0,0,.35);transition:transform .18s ease}
+.pcard:hover{transform:translateY(-5px)}
+.pcard .ph{aspect-ratio:4/3;background:#e9e4d4;overflow:hidden}
+.pcard .ph img{width:100%;height:100%;object-fit:cover}
+.pcard .ph .ini{width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+  font-size:88px;font-weight:900;color:#221a05;background:linear-gradient(135deg,var(--gold2),var(--gold))}
+.pcard .bd{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pcard .nm{font-size:30px;font-weight:900;color:var(--ink);line-height:1.3}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{font-size:20px;font-weight:800;padding:4px 14px;border-radius:999px;line-height:1.5}
+.badge.id-core{background:#1a1a2e;color:var(--gold2)}
+.badge.id-advisor{background:#7c2d12;color:#ffe9d6}
+.badge.id-partner{background:#e7f6f3;color:#0f5c50}
+.badge.cat{background:#f3ead2;color:#6b4e08}
+.pcard .ttl{font-size:21px;color:var(--ink2);font-weight:700}
+.pcard .coop{font-size:20px;color:var(--ink2)}
+.pcard .coop b{color:var(--ink)}
+.pcard .plink{font-size:20px;font-weight:800;color:#9a6b0f;text-decoration:none}
+.pcard .plink:hover{text-decoration:underline}
+.pick-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:auto;padding-top:8px}
+.pick{font-size:20px;font-weight:900;padding:12px 4px;border-radius:14px;cursor:pointer;
+  border:2px solid #d8d2c0;background:#faf6ec;color:var(--ink);transition:all .15s ease;font-family:inherit}
+.pick:hover{border-color:var(--gold)}
+.pick.on{background:var(--ink);color:var(--gold2);border-color:var(--ink)}
+.empty-note{font-size:22px;color:#cfc9b8;background:var(--bg2);border:1px dashed var(--line);
+  border-radius:20px;padding:34px;text-align:center}
+/* 合作方式彈窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(5,5,14,.72);z-index:90;display:none;align-items:center;justify-content:center;padding:20px}
+.modal-mask.open{display:flex}
+.modal{background:#fff;color:var(--ink);border-radius:26px;max-width:640px;width:100%;padding:34px 32px;max-height:90vh;overflow:auto}
+.modal h3{color:var(--ink)}
+.modal p{font-size:20px;color:var(--ink2);margin:8px 0 20px}
+.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mode{font-size:21px;font-weight:800;padding:16px 12px;border-radius:16px;cursor:pointer;font-family:inherit;
+  border:2px solid #d8d2c0;background:#faf6ec;color:var(--ink)}
+.mode:hover{border-color:var(--gold);background:#f3ead2}
+.modal .close-x{float:right;background:none;border:none;font-size:30px;cursor:pointer;color:var(--ink2);line-height:1}
+/* AI 媒合 */
+.ai-box{background:linear-gradient(160deg,#1b1b38,#12122a);border:1px solid var(--line);border-radius:28px;padding:36px;margin-top:36px}
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.field label{display:block;font-size:20px;font-weight:800;color:var(--gold);margin-bottom:8px}
+.field input,.field textarea{width:100%;min-width:0;font-size:22px;padding:14px 18px;border-radius:14px;
+  border:2px solid rgba(255,255,255,.2);background:#0d0d1a;color:#fff;font-family:inherit}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
+.ex-row{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.ai-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.ai-note{font-size:20px;color:#cfc9b8}
+.match-tag{display:inline-block;background:var(--accent);color:#fff;font-size:20px;font-weight:900;
+  padding:4px 16px;border-radius:999px;margin-bottom:10px}
+.reason{font-size:20px;color:var(--ink2);background:#faf6ec;border-left:6px solid var(--gold);
+  border-radius:10px;padding:12px 16px}
+.reason b{color:var(--ink)}
+/* 已選團隊 */
+.team-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:80;width:min(1180px,calc(100% - 28px));
+  background:rgba(20,20,43,.96);border:1px solid var(--line);border-radius:22px;padding:14px 20px;
+  display:flex;align-items:center;gap:16px;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.team-bar .tb-txt{font-size:21px;font-weight:800;color:#fff;min-width:0}
+.team-bar .tb-txt span{color:var(--gold)}
+.team-bar .spacer{flex:1}
+.team-bar .btn{padding:12px 26px;font-size:21px;white-space:nowrap}
+.drawer{position:fixed;inset:0;z-index:85;display:none}
+.drawer.open{display:block}
+.drawer .mask{position:absolute;inset:0;background:rgba(5,5,14,.7)}
+.drawer .panel{position:absolute;right:0;top:0;height:100%;width:min(520px,100%);background:#14142b;
+  border-left:1px solid var(--line);padding:30px 26px 110px;overflow:auto}
+.drawer h3{color:#fff}
+.sel-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;
+  padding:16px 18px;margin-top:14px}
+.sel-item .sn{font-size:24px;font-weight:900;color:#fff}
+.sel-item .sm{font-size:20px;color:#e9e4d4}
+.sel-item .tags{font-size:20px;color:var(--gold2);font-weight:800}
+.sel-item button{margin-top:8px;font-size:20px;font-weight:800;background:none;border:2px solid rgba(255,255,255,.3);
+  color:#fff;border-radius:999px;padding:6px 18px;cursor:pointer;font-family:inherit}
+.sel-item button:hover{border-color:var(--accent);color:var(--accent)}
+.round-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;margin-top:40px;align-items:start}
+.round-table{position:relative;aspect-ratio:1/1;max-width:620px;margin:0 auto;width:100%;
+  background:radial-gradient(circle at 50% 50%,rgba(232,182,76,.16),transparent 62%),
+             radial-gradient(circle at 50% 50%,transparent 55%,rgba(232,182,76,.35) 56%,transparent 57%)}
+.rt-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;
+  background:linear-gradient(135deg,var(--gold),#d99a2b);color:#221a05;border-radius:50%;
+  width:158px;height:158px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-weight:900;font-size:24px;line-height:1.35;padding:14px;box-shadow:0 14px 34px rgba(232,182,76,.4)}
+.rt-seat{position:absolute;transform:translate(-50%,-50%);text-align:center;width:118px}
+.rt-seat .ava{width:76px;height:76px;border-radius:50%;margin:0 auto;overflow:hidden;border:3px solid var(--gold);
+  background:#23233f;display:flex;align-items:center;justify-content:center;
+  font-size:32px;font-weight:900;color:#221a05}
+.rt-seat .ava img{width:100%;height:100%;object-fit:cover}
+.rt-seat .ava .ini{width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--gold2),var(--gold))}
+.rt-seat .rn{font-size:20px;font-weight:900;color:#fff;margin-top:6px;line-height:1.3;
+  text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.rt-empty{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:82%;text-align:center;
+  font-size:22px;color:#cfc9b8}
+.div-box{background:var(--bg2);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px;min-width:0}
+.div-row{display:grid;grid-template-columns:150px 1fr 56px;gap:12px;align-items:center;margin-top:14px}
+.div-row .dl{font-size:20px;font-weight:800;color:#f4f1e8}
+.div-bar{height:20px;background:rgba(255,255,255,.1);border-radius:999px;overflow:hidden;min-width:0}
+.div-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--accent));border-radius:999px}
+.div-row .dn{font-size:20px;font-weight:900;color:var(--gold);text-align:right}
+.div-advice{font-size:21px;color:#e9e4d4;margin-top:22px;background:rgba(232,182,76,.1);
+  border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+/* 母嬰生態圈 */
+.eco-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;margin-top:40px;align-items:start}
+.eco{position:relative;aspect-ratio:1/1;max-width:640px;margin:0 auto;width:100%}
+.eco-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:190px;height:190px;border-radius:50%;
+  background:linear-gradient(135deg,#ff9d7a,var(--accent));color:#fff;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:25px;line-height:1.4;
+  padding:18px;box-shadow:0 16px 40px rgba(255,122,89,.45);z-index:2}
+.eco-node{position:absolute;transform:translate(-50%,-50%);background:#fff;color:var(--ink);border:3px solid var(--gold);
+  border-radius:999px;padding:12px 22px;font-size:21px;font-weight:900;cursor:pointer;font-family:inherit;
+  box-shadow:0 10px 24px rgba(0,0,0,.4);transition:all .15s ease;white-space:nowrap;z-index:2}
+.eco-node:hover{transform:translate(-50%,-50%) scale(1.07)}
+.eco-node.on{background:var(--gold);color:#221a05}
+.eco-info{background:#fff;color:var(--ink);border-radius:24px;padding:30px;min-width:0}
+.eco-info h3{color:var(--ink)}
+.eco-info p{font-size:21px;color:var(--ink2);margin-top:10px}
+.eco-info .same{margin-top:16px;background:#faf6ec;border-left:6px solid var(--accent);
+  border-radius:10px;padding:14px 18px;font-size:21px;color:var(--ink);font-weight:800}
+/* 通用區塊 */
+.alt{background:var(--bg2)}
+.gov-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:36px 0}
+.gov-step{background:#fff;color:var(--ink);border-radius:20px;padding:24px 20px;min-width:0}
+.gov-step .gn{font-size:20px;font-weight:900;color:#9a6b0f;letter-spacing:.1em}
+.gov-step h3{color:var(--ink);font-size:25px;margin:6px 0}
+.gov-step p{font-size:20px;color:var(--ink2)}
+.notice{font-size:20px;color:#cfc9b8;border:1px dashed var(--line);border-radius:16px;padding:18px 22px;margin-top:26px}
+.big-num{font-size:clamp(64px,9vw,120px);font-weight:900;color:var(--gold);line-height:1.1}
+.qual-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.qual{background:linear-gradient(165deg,rgba(232,182,76,.16),rgba(255,255,255,.04));
+  border:1px solid var(--line);border-radius:24px;padding:30px 26px;min-width:0}
+.qual .qn{font-size:44px;font-weight:900;color:var(--gold)}
+.qual h3{color:#fff;margin:8px 0}
+.qual p{font-size:20px;color:#e9e4d4}
+/* CTA 與簡報 */
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px;align-items:start}
+.choice{display:block;width:100%;text-align:left;background:rgba(255,255,255,.06);color:#fff;
+  border:2px solid rgba(255,255,255,.2);border-radius:20px;padding:22px 24px;margin-bottom:14px;
+  font-size:24px;font-weight:900;cursor:pointer;font-family:inherit;transition:all .15s ease}
+.choice small{display:block;font-size:20px;font-weight:600;color:#cfc9b8;margin-top:4px}
+.choice:hover{border-color:var(--gold)}
+.choice.on{background:var(--gold);color:#221a05;border-color:var(--gold)}
+.choice.on small{color:#5c430a}
+.form-box{background:var(--bg2);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:30px;min-width:0}
+.form-box .field{margin-bottom:18px}
+.brief-box{margin-top:30px;background:#fff;color:var(--ink);border-radius:24px;padding:30px}
+.brief-box h3{color:var(--ink)}
+.brief-box textarea{width:100%;min-width:0;font-size:20px;line-height:1.7;padding:18px;border-radius:14px;
+  border:2px solid #d8d2c0;background:#faf6ec;color:var(--ink);font-family:inherit;margin:16px 0}
+.copy-ok{display:none;font-size:21px;font-weight:900;color:#0f7a5c;margin-left:14px}
+footer{background:#080814;border-top:1px solid var(--line);padding:56px 0 130px;text-align:center}
+footer .fl{font-size:21px;color:#cfc9b8;margin:10px 0}
+footer a{color:var(--gold2);text-decoration:none;font-weight:800}
+footer a:hover{text-decoration:underline}
+@media(max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .gov-grid{grid-template-columns:repeat(2,1fr)}
+  .qual-grid{grid-template-columns:repeat(2,1fr)}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .wall{grid-template-columns:repeat(6,1fr)}
+  .ai-grid{grid-template-columns:1fr}
+  .round-wrap,.eco-wrap,.cta-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .wit-grid{grid-template-columns:1fr !important}
+  section{padding:60px 0}
+  .wrap{padding:0 18px}
+  .cards{grid-template-columns:1fr}
+  .three-q{grid-template-columns:1fr}
+  .gov-grid,.qual-grid{grid-template-columns:1fr}
+  .wall{grid-template-columns:repeat(4,1fr)}
+  .mode-grid{grid-template-columns:1fr}
+  .team-bar{flex-wrap:wrap;padding:12px 16px;gap:10px}
+  .team-bar .btn{flex:1}
+  .eco-node{font-size:20px;padding:9px 15px}
+  .eco-center{width:150px;height:150px;font-size:22px}
+  .rt-center{width:128px;height:128px;font-size:21px}
+  .rt-seat{width:96px}
+  .div-row{grid-template-columns:118px 1fr 48px}
+}
+</style>
+</head>
+<body>
+
+<nav class="dots" aria-label="段落導覽">
+  <a href="#hero" title="開場"></a>
+  <a href="#find" title="依分類找夥伴"></a>
+  <a href="#ai" title="AI 幫你媒合"></a>
+  <a href="#team" title="夢幻團隊"></a>
+  <a href="#eco" title="母嬰生態圈"></a>
+  <a href="#gov" title="政府補助"></a>
+  <a href="#witness" title="見證"></a>
+  <a href="#join" title="加入"></a>
+</nav>
+
+<header class="hero" id="hero">
+  <div class="wrap">
+    <span class="kicker">人才資源合作邀請</span>
+    <h1><span style="white-space:nowrap">市場這麼大，</span><br><span class="gold" style="white-space:nowrap">唯有合作拿得下。</span></h1>
+    <p class="lead slogan-sub">你有才華、你有專業，但一個人做，市場看不見你。<strong>我們有人脈、有一整團顧問師、有一條接一條的案子來源。</strong>這裡不談競爭，只談合作：你把專業帶來，我們把人、把資源、把機會，接到你面前。</p>
+    <div class="stat-row">
+      <div class="stat"><div class="num">188 位</div><div class="lab">人才軍火庫，攤開來讓你挑</div></div>
+      <div class="stat"><div class="num">81 位</div><div class="lab">核心隊員與顧問師天團，陪你打仗</div></div>
+      <div class="stat"><div class="num">400 多則</div><div class="lab">YouTube 見證影片，真人真事</div></div>
+      <div class="stat"><div class="num">10 大類</div><div class="lab">專業分類，依你的事業媒合</div></div>
+    </div>
+    <div class="wall" id="photoWall" aria-label="人才照片牆"></div>
+    <p class="wall-cap" id="wallCap"></p>
+    <div class="three-q">
+      <div class="q-card"><div class="q">欣賞誰？</div><p>先把你欣賞的人勾起來。欣賞，就是合作的第一步。</p></div>
+      <div class="q-card"><div class="q">想跟誰合作？</div><p>挑出能跟你互相引薦、共同開發、一起組隊打案子的人。</p></div>
+      <div class="q-card"><div class="q">想認識誰？</div><p>還不熟沒關係，先認識。市場這麼大，人脈先行。</p></div>
+    </div>
+    <div class="hero-cta">
+      <a class="btn" href="#find">開始挑你的隊友</a>
+      <a class="btn ghost" href="#ai">讓 AI 幫我媒合</a>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><span class="track" id="mqTrack"></span></div>
+
+<section id="find">
+  <div class="wrap">
+    <span class="kicker">媒合方式一</span>
+    <h2>依分類找夥伴</h2>
+    <p class="lead" style="margin-top:16px">先想清楚你缺什麼：缺案子、缺通路、缺專業、缺人脈？用分類、身分與關鍵字篩選，把對的人勾進你的隊伍。點「想合作」時，還可以選你們想怎麼合作。</p>
+    <div class="filter-box">
+      <div class="filter-label">依專業分類</div>
+      <div class="chips" id="catChips"></div>
+      <div class="filter-label">依身分</div>
+      <div class="chips" id="idChips"></div>
+      <div class="search-row">
+        <input type="search" id="kw" placeholder="輸入關鍵字搜尋：姓名、專業、合作事項都可以" aria-label="關鍵字搜尋">
+      </div>
+    </div>
+    <p class="result-line" id="resultLine"></p>
+    <div class="cards" id="cardGrid"></div>
+    <div style="text-align:center;margin-top:34px"><button type="button" class="btn ghost" id="moreBtn">看更多人才</button></div>
+    <div class="empty-note" id="emptyNote" style="display:none">這個條件下目前沒有符合的人才。換個分類或關鍵字試試，或到下面讓 AI 幫你媒合。</div>
+  </div>
+</section>
+
+<section id="ai" class="alt">
+  <div class="wrap">
+    <span class="kicker">媒合方式二</span>
+    <h2>AI 幫你媒合</h2>
+    <p class="lead" style="margin-top:16px">不用自己翻名單。告訴我們你的專業、你的顧客是誰、你想達成什麼目標，系統會用「共同顧客族群」與「專業互補」的邏輯，從人才庫裡挑出適合跟你組隊的人，並逐位說明推薦理由。</p>
+    <div class="ai-box">
+      <div class="ai-grid">
+        <div class="field"><label for="aiSkill">你的專業</label><input id="aiSkill" type="text" placeholder="例如：胎毛筆製作"></div>
+        <div class="field"><label for="aiCust">你的顧客族群</label><input id="aiCust" type="text" placeholder="例如：新手爸媽"></div>
+        <div class="field"><label for="aiGoal">你的目標</label><input id="aiGoal" type="text" placeholder="例如：接到更多訂單、打開通路"></div>
+      </div>
+      <div class="filter-label" style="margin-top:24px">快速範例，點一個直接看媒合結果</div>
+      <div class="ex-row" id="exRow"></div>
+      <div class="ai-actions">
+        <button class="btn" id="aiGo" type="button">開始媒合</button>
+        <span class="ai-note">媒合建議會說明共同顧客、專業互補與打包加乘的理由，你再決定要不要加入。</span>
+      </div>
+    </div>
+    <div id="aiResult" style="margin-top:36px"></div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <span class="kicker">媒合方式三</span>
+    <h2>自己挑選，組你的夢幻團隊</h2>
+    <p class="lead" style="margin-top:16px">像巴菲特選股一樣，選你未來三年的隊友。你勾選的人會圍坐在圓桌旁，中間那個位置，就是你。團隊太集中在同一種專業，系統會提醒你補上互補的人。</p>
+    <div class="round-wrap">
+      <div class="round-table" id="roundTable"></div>
+      <div class="div-box">
+        <h3 style="color:#fff">組合分散度</h3>
+        <p style="font-size:20px;color:#cfc9b8;margin-top:6px">一支好隊伍，要有不同專業互相補位。下面是你目前隊伍的分類分布。</p>
+        <div id="divRows"></div>
+        <div class="div-advice" id="divAdvice">還沒有勾選任何人。先到上面挑幾位你欣賞、想合作、想認識的人，這裡就會開始幫你看組合。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="eco" class="alt">
+  <div class="wrap">
+    <span class="kicker">看懂合作的邏輯</span>
+    <h2>母嬰生態圈：行業不同，顧客相同</h2>
+    <p class="lead" style="margin-top:16px">做胎毛筆的、賣嬰兒車的、送月子餐的，看起來是不同行業，其實面對的是同一群人：孕婦與新手爸媽。點一點周圍的行業，看看他們怎麼互相把顧客送到對方手上。</p>
+    <div class="eco-wrap">
+      <div class="eco" id="ecoCircle"></div>
+      <div class="eco-info" id="ecoInfo"></div>
+    </div>
+  </div>
+</section>
+
+<section id="gov">
+  <div class="wrap">
+    <span class="kicker">明年重要案源</span>
+    <h2>政府補助：組隊提案，競爭力完全不同</h2>
+    <p class="lead" style="margin-top:16px">政府每年釋出的計畫池，從 <strong class="gold">400 億</strong>到 <strong class="gold">1000 億</strong>級的規模都有。一個人提案，評審看到的是一家小公司；一支隊伍提案，評審看到的是完整的執行能力。明年，我們把政府補助當成重要案源，提前組隊、提前準備。</p>
+    <div class="gov-grid">
+      <div class="gov-step"><div class="gn">第一棒</div><h3>補助顧問</h3><p>懂計畫規則、懂申請節奏，知道哪一池水適合你游。</p></div>
+      <div class="gov-step"><div class="gn">第二棒</div><h3>AI／數位轉型</h3><p>把數位工具與 AI 導入寫進計畫，讓提案有亮點、有數據。</p></div>
+      <div class="gov-step"><div class="gn">第三棒</div><h3>行銷品牌</h3><p>把成果說成故事，讓評審與市場都看得懂你的價值。</p></div>
+      <div class="gov-step"><div class="gn">第四棒</div><h3>專業服務</h3><p>財務、法務、地政、工程等專業背書，補齊計畫的可信度。</p></div>
+      <div class="gov-step"><div class="gn">第五棒</div><h3>協會通路</h3><p>協會與聯盟的人脈與通路，讓計畫落地有人、有場域。</p></div>
+    </div>
+    <button class="btn" type="button" id="govJump">去看政府補助分類的人才</button>
+    <p class="notice">說清楚：組隊能提高媒合效率與提案競爭力，但不保證取得補助或案件。補助能不能拿到，要看計畫條件、提案品質與審查結果。我們能做的，是讓你不要一個人上場。</p>
+  </div>
+</section>
+
+<section id="witness" class="alt">
+  <div class="wrap">
+    <span class="kicker">真人真事</span>
+    <h2>400 多則 YouTube 見證</h2>
+    <div style="display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;margin-top:30px" class="wit-grid">
+      <div class="big-num">400+</div>
+      <div style="min-width:0">
+        <p class="lead">合作講得再好聽，不如真人站出來說。人才軍火庫裡已經累積 400 多則 YouTube 見證影片，一位一位，都是真實的人、真實的事業、真實的改變。先去看看他們，再決定你要跟誰站在一起。</p>
+        <p style="margin-top:24px"><a class="btn" href="https://event.bymyway.com/curated/talent-resource/" target="_blank" rel="noopener">看人才軍火庫與見證</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="qual">
+  <div class="wrap">
+    <span class="kicker">加入的資格</span>
+    <h2>我們只找四種人</h2>
+    <p class="lead" style="margin-top:16px">不用你現在多厲害，不用你公司多大。只要你符合下面四項，這裡就有你的位置。</p>
+    <div class="qual-grid">
+      <div class="qual"><div class="qn">01</div><h3>有上進心</h3><p>不甘心事業就停在這裡，願意學、願意改、願意往前走。</p></div>
+      <div class="qual"><div class="qn">02</div><h3>想壯大事業</h3><p>想接更大的案子、進更大的市場，讓專業被更多人看見。</p></div>
+      <div class="qual"><div class="qn">03</div><h3>願意找顧問資源組團隊</h3><p>知道一個人走得快、一群人走得遠，願意借力使力。</p></div>
+      <div class="qual"><div class="qn">04</div><h3>真誠合作</h3><p>來合作，不是來競爭。說到做到，互相成就，1+1 大於 2。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="join" class="alt">
+  <div class="wrap">
+    <span class="kicker">最後一步</span>
+    <h2>那你有沒有想要來？</h2>
+    <p class="lead" style="margin-top:16px">選一個你現在的想法，填上你的資料，系統會即時幫你整理一份組局簡報，包含你勾選的隊友。複製下來，透過大樹教練官網聯絡，我們就知道怎麼接你。</p>
+    <div class="cta-grid">
+      <div style="min-width:0">
+        <button class="choice" type="button" data-choice="想加入團隊">想加入團隊<small>我準備好了，想成為團隊的一員，一起打市場。</small></button>
+        <button class="choice" type="button" data-choice="先組一支合作隊伍聊聊">先組一支合作隊伍聊聊<small>先用我勾選的人組一隊，坐下來談怎麼合作。</small></button>
+        <button class="choice" type="button" data-choice="先看資源與見證">先看資源與見證<small>先讓我看看人才庫與 400 多則見證，再決定。</small></button>
+        <p class="notice">這個頁面是靜態頁面，不會自動送出你的資料，也不會假裝已經收到。請複製右邊的組局簡報，透過大樹教練官網 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">bymyway.com</a> 聯絡，把簡報貼給我們。</p>
+      </div>
+      <div class="form-box">
+        <div class="field"><label for="fName">你的姓名</label><input id="fName" type="text" placeholder="請輸入你的姓名"></div>
+        <div class="field"><label for="fSkill">你的專業</label><input id="fSkill" type="text" placeholder="例如：嬰兒用品通路"></div>
+        <div class="field"><label for="fCust">你的顧客族群</label><input id="fCust" type="text" placeholder="例如：新手爸媽"></div>
+        <div class="field"><label for="fGoal">你的目標</label><input id="fGoal" type="text" placeholder="例如：明年接到政府補助案、打開新通路"></div>
+        <div class="field" style="margin-bottom:0"><label for="fBring">你能帶來的專長</label><textarea id="fBring" rows="3" placeholder="例如：我有通路、我有客戶名單、我會辦活動"></textarea></div>
+      </div>
+    </div>
+    <div class="brief-box">
+      <h3>你的組局簡報</h3>
+      <p style="font-size:20px;color:var(--ink2);margin-top:6px">邊填邊即時更新。複製整份簡報，貼給大樹教練官網聯絡窗口即可。</p>
+      <textarea id="brief" rows="12" readonly></textarea>
+      <button class="btn" type="button" id="copyBrief">複製組局簡報</button>
+      <span class="copy-ok" id="copyOk">複製成功，去貼上吧。</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fl">本網頁由 Muse AI 製作</p>
+    <p class="fl"><a href="https://www.bymyway.com/" target="_blank" rel="noopener">出品人：大樹教練</a></p>
+    <p class="fl"><a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></p>
+    <p class="fl"><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></p>
+  </div>
+</footer>
+
+<div class="team-bar" id="teamBar">
+  <div class="tb-txt">你的隊伍：已選 <span id="tbCount">0</span> 人</div>
+  <div class="spacer"></div>
+  <a class="btn ghost" href="#team">看夢幻團隊</a>
+  <button class="btn" type="button" id="openDrawer">已選清單</button>
+</div>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="mask" id="drawerMask"></div>
+  <div class="panel">
+    <button class="close-x" type="button" id="drawerClose" style="float:right;background:none;border:none;font-size:34px;color:#fff;cursor:pointer;line-height:1">×</button>
+    <h3>已選清單</h3>
+    <p style="font-size:20px;color:#cfc9b8;margin-top:6px">這些人會一起進你的組局簡報。</p>
+    <div id="drawerList"></div>
+    <p style="margin-top:26px"><a class="btn" href="#join" id="drawerCta">去完成組局簡報</a></p>
+  </div>
+</div>
+
+<div class="modal-mask" id="modeMask">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="close-x" type="button" id="modeClose">×</button>
+    <h3 id="modeTitle">想怎麼合作？</h3>
+    <p id="modeDesc"></p>
+    <div class="mode-grid" id="modeGrid"></div>
+  </div>
+</div>
+
+<script>
+const ROSTER = [{"name": "余尚恩博士", "identity": "核心隊員", "category": "AI／數位轉型", "title": "余尚恩博士・國立屏東科技大學助理教授・經濟部雙中級 AI 應用規劃師", "coop": "AI 財商教學與 AI 應用規劃諮詢", "page_url": "https://event.bymyway.com/curated/yu-shang-en/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/598c744169.webp"}, {"name": "鄒昆廷", "identity": "核心隊員", "category": "AI／數位轉型", "title": "朋昶數位科技總監・企業 AI 導入顧問", "coop": "企業 AI 導入、ERP／CRM 與數位轉型顧問", "page_url": "https://event.bymyway.com/curated/kunting/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/c97dbe1327.webp"}, {"name": "李中閔", "identity": "核心隊員", "category": "協會資源", "title": "高雄市長明商圈總幹事・高雄市職能發展協會常務理事", "coop": "商圈與協會運作、AI 影音講座合作", "page_url": "https://event.bymyway.com/curated/lee-chungmin/", "photo_url": "https://event.bymyway.com/curated/real-ai/images/sky/29.webp"}, {"name": "楊豐憶", "identity": "核心隊員", "category": "專業服務", "title": "楊豐憶 Howard・DPPA Taiwan 第一屆理事長・觸覺科技執行長", "coop": "數位產品護照與永續合規諮詢", "page_url": "https://event.bymyway.com/curated/yang-fengyi/", "photo_url": ""}, {"name": "孫林宏証博士", "identity": "核心隊員", "category": "教育培訓", "title": "孫林宏証博士・教育科技與 AI 教學專家", "coop": "可合作課程、講座與企業培訓引薦（教學進化學院創辦人・講師教練）", "page_url": "https://event.bymyway.com/curated/drsoonlin/", "photo_url": "https://event.bymyway.com/curated/real-ai/images/sky/27.webp"}, {"name": "凌榆舜", "identity": "核心隊員", "category": "行銷品牌", "title": "iSmart 南區業務經理・跨領域數位轉型顧問", "coop": "AI 落地、在地行銷與 GEO 品牌曝光合作", "page_url": "https://event.bymyway.com/curated/lingyushun/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/bf78b655bd.webp"}, {"name": "林家旭博士", "identity": "核心隊員", "category": "行銷品牌", "title": "台灣形象設計發展協會理事長・博士", "coop": "品牌形象設計與設計決策諮詢", "page_url": "https://event.bymyway.com/curated/charles-lin/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/03e8ecfdf3.webp"}, {"name": "連啓佑", "identity": "核心隊員", "category": "行銷品牌", "title": "將能數位行銷創辦人／執行長・台灣搜尋產業先驅", "coop": "SEO／GEO 搜尋行銷，讓品牌在搜尋與 AI 答案中被看見", "page_url": "https://event.bymyway.com/curated/lianchiyu/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/3e315a7075.webp"}, {"name": "邱裕榮", "identity": "核心隊員", "category": "行銷品牌", "title": "當 AI 遇上農業｜從媒體到使命的跨界行者", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（當 AI 遇上農業｜從媒體到使命的跨界行者）", "page_url": "https://event.bymyway.com/curated/qiu-yurong-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/4aef1ba8a5.webp"}, {"name": "顧瀚鈞", "identity": "核心隊員", "category": "顧問策略", "title": "顧瀚鈞 Jacky・宏富科技投資顧問創辦人・商業模式架構師", "coop": "可合作企業顧問、策略規劃與轉介諮詢（商業模式架構師）", "page_url": "https://event.bymyway.com/curated/jacky-brand/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/c05f6092f2.webp"}, {"name": "劉惠華 博士", "identity": "顧問師天團", "category": "AI／數位轉型", "title": "從茶席到雲端 — AI 創新應用專家", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（從茶席到雲端 — AI 創新應用專家）", "page_url": "https://event.bymyway.com/curated/liu-huihua/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/808006d05c.webp"}, {"name": "奎嵐 KueiLan", "identity": "顧問師天團", "category": "AI／數位轉型", "title": "自媒體內容創作者・AI 教學講師・社群操盤手", "coop": "AI 教學、自媒體內容與社群操盤合作", "page_url": "https://event.bymyway.com/curated/kueilan/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/fd230987f0.webp"}, {"name": "曾志雄博士", "identity": "顧問師天團", "category": "AI／數位轉型", "title": "傑飛特科技創辦人・成大資工博士", "coop": "科技研發與 AI 技術導入諮詢", "page_url": "https://event.bymyway.com/curated/scott-dr/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/6b0d7290cc.webp"}, {"name": "王鈺", "identity": "顧問師天團", "category": "AI／數位轉型", "title": "新局藍圖 AI 商業架構師｜AI 獲客・銷售轉化・自動化・降本增效", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（新局藍圖 AI 商業架構師｜AI 獲客・銷售轉化・自動化・降本增效）", "page_url": "https://event.bymyway.com/curated/wangyu/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/941f53ca78.webp"}, {"name": "孔令峯", "identity": "顧問師天團", "category": "健康母嬰", "title": "華人愛心協談與健康家庭促進協會", "coop": "愛心協談與健康家庭推廣合作", "page_url": "https://event.bymyway.com/curated/kong-ling-feng/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/873459c555.webp"}, {"name": "張瓊方", "identity": "顧問師天團", "category": "健康母嬰", "title": "中華身心平衡推廣協會 創會理事長", "coop": "身心平衡健康推廣與課程合作", "page_url": "https://event.bymyway.com/curated/zhang-qiongfang/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/91b83ec2a8.webp"}, {"name": "楊境界博士", "identity": "顧問師天團", "category": "健康母嬰", "title": "漢諾威精密科技股份有限公司 高級技術顧問・漢諾威研發團隊・低氘水技術", "coop": "低氘水技術與健康科技合作", "page_url": "https://event.bymyway.com/curated/hnv-cc/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/f8d4b8c8a4.webp"}, {"name": "鄒國蘇醫師", "identity": "顧問師天團", "category": "健康母嬰", "title": "陪孩子把潛能找回來的早療推手", "coop": "兒童早期療育與潛能發展諮詢", "page_url": "https://event.bymyway.com/curated/zou-kuo-su/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/eb44c2e827.webp"}, {"name": "陳彥玲博士", "identity": "顧問師天團", "category": "健康母嬰", "title": "全球健康發展協會副理事長・心身醫學與整體心理學博士", "coop": "全球健康推廣與心身醫學講座合作", "page_url": "https://event.bymyway.com/curated/chen-alice/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/a4488ea6ce.webp"}, {"name": "吳俊誠", "identity": "顧問師天團", "category": "協會資源", "title": "全美戲院經理・赤嵌朋派商圈創會理事長", "coop": "可合作協會資源串聯與活動引薦（全美戲院經理・赤嵌朋派創會理事長）", "page_url": "https://event.bymyway.com/curated/wu-juncheng-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/433daa1663.webp"}, {"name": "周睿麒", "identity": "顧問師天團", "category": "協會資源", "title": "永樂市場資深布商・永樂商圈發展協會創會理事長・布思綠創辦人", "coop": "商圈發展協會串接與布料產業合作", "page_url": "https://event.bymyway.com/curated/zhou-ruiqi/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/080a92d26d.webp"}, {"name": "林家羽", "identity": "顧問師天團", "category": "協會資源", "title": "中華新媒體影音發展協會秘書長", "coop": "可合作協會資源串聯與活動引薦（中華新媒體影音發展協會秘書長）", "page_url": "https://event.bymyway.com/curated/lin-jiayu/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/6386d3cf27.webp"}, {"name": "楊曉熹博士", "identity": "顧問師天團", "category": "協會資源", "title": "從實驗室、職場到禾場的牧者", "coop": "教會與社群關懷資源串接", "page_url": "https://event.bymyway.com/curated/yang-xiaoxi/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/973281f9df.webp"}, {"name": "薛德民 Seven", "identity": "顧問師天團", "category": "協會資源", "title": "金門扶輪社第29屆社長", "coop": "扶輪社人脈與公益社群串接", "page_url": "https://event.bymyway.com/curated/xue-dimin/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/30846ba386.webp"}, {"name": "賴昭賢", "identity": "顧問師天團", "category": "協會資源", "title": "高雄臨海產業園區廠商協進會 理事長・永覲工業股份有限公司 董事長", "coop": "產業園區廠商協會串接與工業企業合作", "page_url": "https://event.bymyway.com/curated/zhaoxian/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/29f8df87ea.webp"}, {"name": "鄒祥星 CP Helen", "identity": "顧問師天團", "category": "協會資源", "title": "亞勃華騰國際商業董事長・竹夢扶輪社創社社長", "coop": "扶輪社與國際商業人脈串接", "page_url": "https://event.bymyway.com/curated/helen/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/ff89be299e.webp"}, {"name": "鍾俊榮長老", "identity": "顧問師天團", "category": "協會資源", "title": "從長樂村出發的利他人生", "coop": "教會與利他社群人脈串接", "page_url": "https://event.bymyway.com/curated/zhong-junrong/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/5e28169419.webp"}, {"name": "鍾小惠 Vicky", "identity": "顧問師天團", "category": "協會資源", "title": "台中市數位知識經濟協會 秘書長", "coop": "可合作政府補助／資源媒合與企業申請輔導引薦（台中市數位知識經濟協會 秘書長）", "page_url": "https://event.bymyway.com/curated/vicky-chung/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/218ce4ccb0.webp"}, {"name": "陳俊宏", "identity": "顧問師天團", "category": "協會資源", "title": "大臺南生命線協會理事長", "coop": "生命線公益與心理支持資源連結", "page_url": "https://event.bymyway.com/curated/chen-junhong-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/2fa56a5718.webp"}, {"name": "陳淑玲", "identity": "顧問師天團", "category": "協會資源", "title": "正和地政士事務所負責人・產權服務", "coop": "可合作專業服務轉介與企業客戶引薦（正和地政士事務所・產權服務）", "page_url": "https://event.bymyway.com/curated/angel-sister/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/0b42bb98ed.webp"}, {"name": "傅恩平", "identity": "顧問師天團", "category": "專業服務", "title": "榮益齋有限公司・商務英漢通譯", "coop": "可合作專業服務轉介與企業客戶引薦（商務英漢通譯・榮益齋有限公司）", "page_url": "https://event.bymyway.com/curated/fu-enping/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/5cd4b8159b.webp"}, {"name": "吳梵", "identity": "顧問師天團", "category": "專業服務", "title": "華語・台語雙棲詞曲創作人・豪記唱片製作人", "coop": "華語／台語詞曲創作與唱片製作合作", "page_url": "https://event.bymyway.com/curated/wufan/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/ac37ede8f4.webp"}, {"name": "楊仁豪", "identity": "顧問師天團", "category": "專業服務", "title": "聖橋國際專利商標事務所・第二代主持人", "coop": "專利商標申請與智財布局諮詢", "page_url": "https://event.bymyway.com/curated/sbip/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/88adc635eb.webp"}, {"name": "鄭憲聰", "identity": "顧問師天團", "category": "專業服務", "title": "憲樂錄音室創辦人・錄音製作人", "coop": "錄音製作與音樂錄製合作", "page_url": "https://event.bymyway.com/curated/sendstudio/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/c25b481644.webp"}, {"name": "黃國彰", "identity": "顧問師天團", "category": "專業服務", "title": "跨領域能源發明人", "coop": "能源發明與跨領域產品開發合作", "page_url": "https://event.bymyway.com/curated/inventor/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/68c5d8274c.webp"}, {"name": "周龍鴻博士 Roger", "identity": "顧問師天團", "category": "教育培訓", "title": "長宏專案創辦人・台灣首位 CST・Scrum Alliance 全球董事", "coop": "專案管理與 Scrum 敏捷培訓合作", "page_url": "https://event.bymyway.com/curated/roger-chou/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/ef4ad0f68a.webp"}, {"name": "大A師兄 陳杉榕", "identity": "顧問師天團", "category": "教育培訓", "title": "從銷售講台走進山林的種樹達人", "coop": "種樹與環境教育、銷售講座合作", "page_url": "https://event.bymyway.com/curated/da-a-brother/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/1b7d674ced.webp"}, {"name": "大樹教練", "identity": "顧問師天團", "category": "教育培訓", "title": "大樹教育顧問創辦人・海餅乾俱樂部創辦人", "coop": "企業培訓、演講與商務團隊組建合作", "page_url": "https://event.bymyway.com/curated/coachwu/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/613b211aa4.webp"}, {"name": "尤濬哲博士", "identity": "顧問師天團", "category": "教育培訓", "title": "夜市小霸王科技教學品牌創辦人・小霸王有限公司負責人", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（夜市小霸王 — 生生有 Token）", "page_url": "https://event.bymyway.com/curated/you-junzhe/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/d6834e4d2e.webp"}, {"name": "林延蓁 Alin", "identity": "顧問師天團", "category": "教育培訓", "title": "蓁湘雅苑執行長・首席茶藝師", "coop": "可合作健康美學產品／服務通路與客戶引薦（蓁湘雅苑執行長・首席茶藝師）", "page_url": "https://event.bymyway.com/curated/lin-yanzhen/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/21217c3c75.webp"}, {"name": "楊仟慧 Adia", "identity": "顧問師天團", "category": "教育培訓", "title": "當代藝術家・南法藝術家莊園創辦人", "coop": "當代藝術展覽與美學課程合作", "page_url": "https://event.bymyway.com/curated/adia/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/01b085eb1d.webp"}, {"name": "楊在珍", "identity": "顧問師天團", "category": "教育培訓", "title": "陪伴退休教師知識創業，完成自己的線上課程", "coop": "可合作課程、講座與企業培訓引薦（陪伴退休教師知識創業，完成自己的線上課程）", "page_url": "https://event.bymyway.com/curated/yang-zai-zhen/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/64c12b829c.webp"}, {"name": "楊尚儒博士", "identity": "顧問師天團", "category": "教育培訓", "title": "從首席的椅子，走向指揮台．小提琴・中提琴 D.M.A.", "coop": "可合作課程、講座與企業培訓引薦（從首席的椅子，走向指揮台．小提琴・中提琴 D.M.A.）", "page_url": "https://event.bymyway.com/curated/yang-shang-ru-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/5410de31dd.webp"}, {"name": "洪繡巒老師 Salina Hong", "identity": "顧問師天團", "category": "教育培訓", "title": "歐遊女王・國際管理與禮儀專家", "coop": "國際禮儀培訓與歐洲旅遊講座合作", "page_url": "https://event.bymyway.com/curated/salina-hong/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/a7c80af82c.webp"}, {"name": "王夏儷", "identity": "顧問師天團", "category": "教育培訓", "title": "音樂與藝術創意・EZ Player 執行長・音樂總監", "coop": "音樂教育、演出與音樂活動合作", "page_url": "https://event.bymyway.com/curated/wang-xiali/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/db253eff56.webp"}, {"name": "蕭蓓霖 Michelle", "identity": "顧問師天團", "category": "教育培訓", "title": "8C咖啡創辦人・台灣國際咖啡證照協會創會理事長", "coop": "咖啡證照培訓與咖啡品牌合作", "page_url": "https://event.bymyway.com/curated/8ccafe/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/ce40fcb6b2.webp"}, {"name": "蘇秦", "identity": "顧問師天團", "category": "教育培訓", "title": "AI 創意教學專家", "coop": "AI 創意教學課程與講座合作", "page_url": "https://event.bymyway.com/curated/suchin/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/1bc2ce95e4.webp"}, {"name": "許哲誠", "identity": "顧問師天團", "category": "教育培訓", "title": "視障鋼琴家", "coop": "鋼琴演奏與音樂講座合作", "page_url": "https://event.bymyway.com/curated/xu-zhe-cheng/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/ed210f3ded.webp"}, {"name": "賴柏仰", "identity": "顧問師天團", "category": "教育培訓", "title": "康傑國際總經理・企業培訓講師・《積極致富》作者", "coop": "可合作協會資源串聯與活動引薦（康傑國際總經理・企業培訓講師・《積極致富》作者）", "page_url": "https://event.bymyway.com/curated/lai-boyang-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/2f383b2bdf.webp"}, {"name": "陳佩君", "identity": "顧問師天團", "category": "教育培訓", "title": "鋼琴家・音樂教育家", "coop": "可合作課程、講座與企業培訓引薦（鋼琴家・音樂教育家）", "page_url": "https://event.bymyway.com/curated/peipei1983/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/fca3877a3f.webp"}, {"name": "陳宜璟", "identity": "顧問師天團", "category": "教育培訓", "title": "薩加瑪奇克創藝學院創辦人", "coop": "創藝學院課程與藝術教育合作", "page_url": "https://event.bymyway.com/curated/chen-yijing/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/8515f9f50f.webp"}, {"name": "陳龍", "identity": "顧問師天團", "category": "教育培訓", "title": "姓名學教授師《改變今生》— 名中透玄機，字裡藏乾坤", "coop": "可合作課程、講座與企業培訓引薦（姓名學教授師《改變今生》— 名中透玄機，字裡藏乾坤）", "page_url": "https://event.bymyway.com/curated/chen-long/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/10331b2fbf.webp"}, {"name": "黃源謀", "identity": "顧問師天團", "category": "教育培訓", "title": "臺南市國際導覽解說協會理事長・歷史說書人", "coop": "可合作協會資源串聯與活動引薦（府城導覽．法律出身的歷史說書人）", "page_url": "https://event.bymyway.com/curated/huang-yuanmou-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/4c300e2ef8.webp"}, {"name": "鄭儷絲 Christian", "identity": "顧問師天團", "category": "聯盟行銷", "title": "中華網紅協會創會理事長・直播教母 Christian", "coop": "可合作協會資源串聯與活動引薦（中華網紅協會創會理事長・台灣網紅直播界教母）", "page_url": "https://event.bymyway.com/curated/zheng-lisi-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/864e7930a4.webp"}, {"name": "張騰文", "identity": "顧問師天團", "category": "行銷品牌", "title": "柚式藝術(花藝設計)", "coop": "花藝設計與品牌活動佈置合作", "page_url": "https://event.bymyway.com/curated/flower-site/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/590f7a1021.webp"}, {"name": "林佳伶 Lavi", "identity": "顧問師天團", "category": "行銷品牌", "title": "荷緻形象創辦人・國際形象顧問 Lavi", "coop": "可合作品牌行銷、內容與曝光專案引薦（荷緻形象創辦人・國際形象顧問）", "page_url": "https://event.bymyway.com/curated/Lavi-Lin-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/30e87a3c4f.webp"}, {"name": "林泓丞", "identity": "顧問師天團", "category": "行銷品牌", "title": "鏡頭後面的人 — 台南應用科技大學兼任講師", "coop": "可合作課程、講座與企業培訓引薦（鏡頭後面的人 — 台南應用科技大學兼任講師）", "page_url": "https://event.bymyway.com/curated/lin-hongcheng/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/b9a8a0912b.webp"}, {"name": "許朝竣", "identity": "顧問師天團", "category": "行銷品牌", "title": "百聖廣告設計工程・主理人", "coop": "廣告設計工程與品牌視覺合作", "page_url": "https://event.bymyway.com/curated/bai-sheng/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/348e64775c.webp"}, {"name": "吳易隆", "identity": "顧問師天團", "category": "通路業務", "title": "rhalife 赤崁糖創辦人——四百年製糖世家第 23 代傳人", "coop": "可合作通路銷售、經銷與客戶引薦（rhalife 赤崁糖創辦人——四百年製糖世家第 23 代傳人）", "page_url": "https://event.bymyway.com/curated/wu-yilong-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/c46732e1ac.webp"}, {"name": "吳錦昌", "identity": "顧問師天團", "category": "通路業務", "title": "順發電腦創辦人暨董事長・Run for Future 公益路跑發起人", "coop": "電腦零售通路合作與公益路跑串接", "page_url": "https://event.bymyway.com/curated/wu-jinchang/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/72045365bb.webp"}, {"name": "張麗蝶", "identity": "顧問師天團", "category": "通路業務", "title": "T1科技 ‧ 元照科技照明 董事長 — 讓每一盞燈照亮健康，也照亮社會", "coop": "照明科技產品與通路合作", "page_url": "https://event.bymyway.com/curated/lidie/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/e0649127d1.webp"}, {"name": "徐嘉成", "identity": "顧問師天團", "category": "通路業務", "title": "舜晉股份有限公司負責人兼執行長", "coop": "AI青年議事與地方創生合作", "page_url": "https://event.bymyway.com/curated/xu-jiacheng-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/3ed1ead226.webp"}, {"name": "李忠儒", "identity": "顧問師天團", "category": "通路業務", "title": "戀家小舖創辦人・董事長", "coop": "品牌零售通路與經銷合作", "page_url": "https://event.bymyway.com/curated/lovingfamily/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/26bffd2da4.webp"}, {"name": "林孟寬", "identity": "顧問師天團", "category": "通路業務", "title": "把現場的需求，變成可以執行的計畫", "coop": "可合作健康美學產品／服務通路與客戶引薦（把現場的需求，變成可以執行的計畫）", "page_url": "https://event.bymyway.com/curated/lin-mengkuan/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/25ba58b2db.webp"}, {"name": "林寶華", "identity": "顧問師天團", "category": "通路業務", "title": "寶麗寶銀樓創辦人・府城志工中隊長", "coop": "銀樓珠寶零售與志工社群串接", "page_url": "https://event.bymyway.com/curated/linbaohua/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/62243b82d0.webp"}, {"name": "楊智凱", "identity": "顧問師天團", "category": "通路業務", "title": "蘭都觀光工廠副總經理・把台南市花種成一個品牌", "coop": "觀光工廠經營與品牌通路合作", "page_url": "https://event.bymyway.com/curated/yang-chihkai/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/86b643fe52.webp"}, {"name": "莊政安 布萊恩", "identity": "顧問師天團", "category": "通路業務", "title": "布萊恩紅茶創辦人", "coop": "紅茶品牌通路與加盟合作", "page_url": "https://event.bymyway.com/curated/brian-blacktea/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/fe12197ce8.webp"}, {"name": "葉宗賢 BOSS", "identity": "顧問師天團", "category": "通路業務", "title": "剪刀手造型美學會館創辦人・台中美髮", "coop": "可合作健康美學產品／服務通路與客戶引薦（剪刀手造型美學會館創辦人・台中美髮）", "page_url": "https://event.bymyway.com/curated/ye-zongxian/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/ed080d8e7f.webp"}, {"name": "許鳳翎 Tina", "identity": "顧問師天團", "category": "通路業務", "title": "剪刀手造型美學會館 共同創辦人・執行長", "coop": "美髮造型品牌經營與門市合作", "page_url": "https://event.bymyway.com/curated/tina-hsu/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/61847a6ad9.webp"}, {"name": "邱南寅", "identity": "顧問師天團", "category": "通路業務", "title": "龍益宗教文物 — 一面牌位，一部家族的故事", "coop": "可合作專業服務轉介與企業客戶引薦（龍益宗教文物 — 一面牌位，一部家族的故事）", "page_url": "https://event.bymyway.com/curated/xiaonan/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/ad134f17b0.webp"}, {"name": "陳和平", "identity": "顧問師天團", "category": "通路業務", "title": "格蘭訂製西服第二代主理人・設計總監", "coop": "訂製西服與專業形象穿搭合作", "page_url": "https://event.bymyway.com/curated/grand/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/9e387994c9.webp"}, {"name": "陳川豐", "identity": "顧問師天團", "category": "通路業務", "title": "凱景實業股份有限公司 總經理・董事", "coop": "實業經營與企業通路合作交流", "page_url": "https://event.bymyway.com/curated/chuanfeng/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/10c1b2ded7.webp"}, {"name": "黃小娟 Maple", "identity": "顧問師天團", "category": "通路業務", "title": "雪格緹諾生化科技 總監・台中中英扶輪社 社長", "coop": "生化科技產品通路與扶輪社串接", "page_url": "https://event.bymyway.com/curated/huang-xiaojuan-muse/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/a96cc44145.webp"}, {"name": "余瑞銘", "identity": "顧問師天團", "category": "顧問策略", "title": "流通顧問・創業導師・AI 應用企業顧問", "coop": "可合作協會資源串聯與活動引薦（三十年陪台灣小店開店的創業顧問）", "page_url": "https://event.bymyway.com/curated/yu-ruiming/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/de0d510361.webp"}, {"name": "張嘉仁顧問", "identity": "顧問師天團", "category": "顧問策略", "title": "iSquare 愛斯奎科技管理顧問工作室", "coop": "科技管理顧問與企業經營諮詢", "page_url": "https://event.bymyway.com/curated/zhang-jiaren/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/ca8ca18b4f.webp"}, {"name": "朱元中", "identity": "顧問師天團", "category": "顧問策略", "title": "天下顧問執行長・ESG 顧問", "coop": "ESG 顧問與企業永續策略規劃", "page_url": "https://event.bymyway.com/curated/patrick-chu/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/6800ea3d17.webp"}, {"name": "朱志成顧問", "identity": "顧問師天團", "category": "顧問策略", "title": "連鎖品牌・加盟總部・HRM 經營顧問", "coop": "連鎖品牌、加盟總部與 HRM 經營顧問", "page_url": "https://event.bymyway.com/curated/zhu-zhicheng/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/af5dd1e081.webp"}, {"name": "李文財", "identity": "顧問師天團", "category": "顧問策略", "title": "點亮青年創業的高雄青創推手", "coop": "青年創業輔導與創業資源串接", "page_url": "https://event.bymyway.com/curated/li-wen-cai/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/77fbfb3566.webp"}, {"name": "楊聰榮博士", "identity": "顧問師天團", "category": "顧問策略", "title": "國立臺灣師範大學 副教授・ESG 碳減量聯盟 理事長", "coop": "ESG 碳減量策略與永續顧問合作", "page_url": "https://event.bymyway.com/curated/yang-brand/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/bd78ddfe15.webp"}, {"name": "蔡曜隆 Richard Tsai", "identity": "顧問師天團", "category": "顧問策略", "title": "總工程師・企業教練・《結繩領導學》作者", "coop": "企業教練與領導力培訓合作", "page_url": "https://event.bymyway.com/curated/richrd-tsai/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/e5574ed6ab.webp"}, {"name": "謝緯翔", "identity": "顧問師天團", "category": "顧問策略", "title": "理賠領航員 · 方碩方顧問有限公司 創辦人／執行長", "coop": "可合作企業顧問、策略規劃與轉介諮詢（理賠領航員 · 方碩方顧問有限公司 創辦人／執行長）", "page_url": "https://event.bymyway.com/curated/xie-wei-xiang/", "photo_url": "https://event.bymyway.com/curated/skyteam/img/invite/roster/d6d01ceeee.webp"}, {"name": "傅鎮德", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "崑山科技大學資訊工程系兼任講師・人工智慧與資料庫管理", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（崑山科技大學資訊工程系兼任講師・人工智慧與資料庫管理）", "page_url": "https://event.bymyway.com/curated/fu-chante-muse/", "photo_url": ""}, {"name": "卡斯伯", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "前端，沒有極限", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（前端，沒有極限）", "page_url": "https://event.bymyway.com/curated/casper/", "photo_url": "https://event.bymyway.com/curated/casper/images/hero.webp"}, {"name": "曾思遠", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "產品開發者 Giga・把複雜做成用得起的產品", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（把 AI Agent 放進企業的日常工作流）", "page_url": "https://event.bymyway.com/curated/zeng-siyuan-muse/", "photo_url": "https://event.bymyway.com/curated/zeng-siyuan-muse/images/P-30.webp"}, {"name": "李羽妍", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "以科技連結美學，讓學習成為生命轉型的力量", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（以科技連結美學，讓學習成為生命轉型的力量）", "page_url": "https://event.bymyway.com/curated/li-yuyan/", "photo_url": "https://event.bymyway.com/curated/li-yuyan/images/IMG-001.webp"}, {"name": "林士民", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "文化科技轉譯者・臺南文創協會理事長", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（文化科技轉譯者・臺南文創協會理事長）", "page_url": "https://event.bymyway.com/curated/shihmin/", "photo_url": "https://event.bymyway.com/curated/shihmin/assets/portrait-v2.jpg"}, {"name": "楊健一", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "數位轉型顧問・次世代 SaaS 智慧選務系統", "coop": "與楊健一的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/yang-smart/", "photo_url": ""}, {"name": "王俊甫", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "AI 與數位轉型・萬加 ONE+ 智能 AI 系統平台", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（AI 與數位轉型・萬加 ONE+ 智能 AI 系統平台）", "page_url": "https://event.bymyway.com/curated/wang-junfu/", "photo_url": "https://event.bymyway.com/curated/wang-junfu/images/img-001.webp"}, {"name": "莊哲昀 AJ", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "把學 AI 變得像喝水一樣簡單", "coop": "與莊哲昀的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/ohth-at-aj/", "photo_url": ""}, {"name": "葉建葳", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "你的網站顧問好幫手", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（你的網站顧問好幫手）", "page_url": "https://event.bymyway.com/curated/ye-jianwei/", "photo_url": "https://event.bymyway.com/curated/ye-jianwei/images/IMG-001.webp"}, {"name": "陳建清", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "亞諾系統科技・電信系統整合與智能弱電", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（亞諾系統科技・電信系統整合與智能弱電）", "page_url": "https://event.bymyway.com/curated/chen-jianqing-muse/", "photo_url": ""}, {"name": "陳柔璇", "identity": "合作夥伴", "category": "AI／數位轉型", "title": "柔灃行銷有限公司負責人・短影音與社群行銷", "coop": "可合作AI導入、數位轉型專案與企業內訓引薦（柔灃行銷有限公司負責人・短影音與社群行銷）", "page_url": "https://event.bymyway.com/curated/chen-rouxuan/", "photo_url": "https://event.bymyway.com/curated/chen-rouxuan/images/hero.webp"}, {"name": "林子淇", "identity": "合作夥伴", "category": "健康母嬰", "title": "服飾店老闆×體重管理顧問 Amber", "coop": "體重管理與服飾零售合作", "page_url": "https://event.bymyway.com/curated/lin-ziqi-muse/", "photo_url": ""}, {"name": "林貝羿", "identity": "合作夥伴", "category": "健康母嬰", "title": "逸心生技創辦人・「淳清淨」品牌主理人", "coop": "可合作健康美學產品／服務通路與客戶引薦（逸心生技創辦人・「淳清淨」品牌主理人）", "page_url": "https://event.bymyway.com/curated/lin-beiyi/", "photo_url": ""}, {"name": "洪嘉妘", "identity": "合作夥伴", "category": "健康母嬰", "title": "凱順草本科技・女人支持女人", "coop": "可合作協會資源串聯與活動引薦（凱順草本科技・女人支持女人）", "page_url": "https://event.bymyway.com/curated/hong-jiayun-muse/", "photo_url": "https://event.bymyway.com/curated/hong-jiayun-muse/images/IMG-001.webp"}, {"name": "王純藝", "identity": "合作夥伴", "category": "健康母嬰", "title": "維納斯行動美學・行動美容師", "coop": "可合作健康美學產品／服務通路與客戶引薦（維納斯行動美學・行動美容師）", "page_url": "https://event.bymyway.com/curated/wang-chunyi-muse/", "photo_url": "https://event.bymyway.com/curated/wang-chunyi-muse/images/P-01.webp"}, {"name": "羅姿麟", "identity": "合作夥伴", "category": "健康母嬰", "title": "自然醫學博士・達弘生物科技董事長", "coop": "生技健康產品合作", "page_url": "https://event.bymyway.com/curated/luo-zilin-muse/", "photo_url": ""}, {"name": "羅琳", "identity": "合作夥伴", "category": "健康母嬰", "title": "米蘭時尚髮型 A+ 設計師・區經理", "coop": "可合作健康美學產品／服務通路與客戶引薦（米蘭時尚髮型 A+ 設計師・區經理）", "page_url": "https://event.bymyway.com/curated/luo-lin/", "photo_url": "https://event.bymyway.com/curated/luo-lin/images/hero.webp"}, {"name": "蘇苗婕", "identity": "合作夥伴", "category": "健康母嬰", "title": "創業名人 I・總裁級品牌大使", "coop": "可合作健康美學產品／服務通路與客戶引薦（創業名人 I・總裁級品牌大使）", "page_url": "https://event.bymyway.com/curated/su-miaojie/", "photo_url": "https://event.bymyway.com/curated/su-miaojie/images/hero.webp"}, {"name": "許怡如", "identity": "合作夥伴", "category": "健康母嬰", "title": "鹿之心美學負責人・臉部皮膚管理", "coop": "可合作健康美學產品／服務通路與客戶引薦（鹿之心美學・臉部皮膚管理）", "page_url": "https://event.bymyway.com/curated/xu-yiru-muse/", "photo_url": ""}, {"name": "郭靜靜", "identity": "合作夥伴", "category": "健康母嬰", "title": "DEAR CHING 台南郭靜靜專業美學", "coop": "可合作健康美學產品／服務通路與客戶引薦（DEAR CHING 台南郭靜靜專業美學）", "page_url": "https://event.bymyway.com/curated/guo-jingjing/", "photo_url": "https://event.bymyway.com/curated/guo-jingjing/images/IMG-008.webp"}, {"name": "鄭禮昂", "identity": "合作夥伴", "category": "健康母嬰", "title": "禮享家企業社・限量版燕窩經銷", "coop": "可合作健康美學產品／服務通路與客戶引薦（禮享家企業社・限量版燕窩經銷）", "page_url": "https://event.bymyway.com/curated/zheng-liang/", "photo_url": "https://event.bymyway.com/curated/zheng-liang/images/photo-hero.webp"}, {"name": "劉雅萍", "identity": "合作夥伴", "category": "協會資源", "title": "世界旗袍皇后大會主席・臺南世旗理事長", "coop": "可合作協會資源串聯與活動引薦（世界旗袍皇后大會主席・臺南世旗理事長）", "page_url": "https://event.bymyway.com/curated/liu-yaping/", "photo_url": "https://event.bymyway.com/curated/liu-yaping/images/photo-hero.webp"}, {"name": "張宏泰", "identity": "合作夥伴", "category": "協會資源", "title": "乳房外科醫師・醫院管理者", "coop": "可合作協會資源串聯與活動引薦（乳房外科醫師・醫院管理者）", "page_url": "https://event.bymyway.com/curated/zhang-hongtai/", "photo_url": "https://event.bymyway.com/curated/zhang-hongtai/images/PHOTO-hero.webp"}, {"name": "張瀚元", "identity": "合作夥伴", "category": "協會資源", "title": "艾琳諾實業創辦人・大臺南生命線協會第23屆理事長", "coop": "可合作協會資源串聯與活動引薦（艾琳諾實業創辦人・大臺南生命線協會第23屆理事長）", "page_url": "https://event.bymyway.com/curated/zhang-hanyuan-muse/", "photo_url": ""}, {"name": "李瑞惠", "identity": "合作夥伴", "category": "協會資源", "title": "有限責任台灣區綠能作物運銷合作社 — 讓田裡的好東西，被看見", "coop": "可合作品牌行銷、內容與曝光專案引薦（有限責任台灣區綠能作物運銷合作社 — 讓田裡的好東西，被看見）", "page_url": "https://event.bymyway.com/curated/li-ruihui-muse/", "photo_url": "https://event.bymyway.com/curated/li-ruihui-muse/images/IMG-001.webp"}, {"name": "邱惠婷", "identity": "合作夥伴", "category": "協會資源", "title": "修好東西，也把人聚回來", "coop": "可合作協會資源串聯與活動引薦（修好東西，也把人聚回來）", "page_url": "https://event.bymyway.com/curated/qiu-huiting/", "photo_url": "https://event.bymyway.com/curated/qiu-huiting/images/IMG-001.webp"}, {"name": "陳淑鈴", "identity": "合作夥伴", "category": "協會資源", "title": "台灣首廟天壇董事會秘書．千算萬算不如天一劃", "coop": "可合作協會資源串聯與活動引薦（台灣首廟天壇董事會秘書．千算萬算不如天一劃）", "page_url": "https://event.bymyway.com/curated/chen-shuling-muse/", "photo_url": "https://event.bymyway.com/curated/chen-shuling-muse/images/IMG-009.webp"}, {"name": "伍芬群", "identity": "合作夥伴", "category": "專業服務", "title": "朽木室內裝修負責人・木工裝潢", "coop": "室內裝修木工工程合作", "page_url": "https://event.bymyway.com/curated/wu-fenqun-muse/", "photo_url": "https://event.bymyway.com/curated/wu-fenqun-muse/images/cover-wu-fenqun.webp"}, {"name": "劉維華", "identity": "合作夥伴", "category": "專業服務", "title": "從上市鐘聲到上課鐘聲", "coop": "與劉維華的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/liu-weihua/", "photo_url": ""}, {"name": "吳宥靜", "identity": "合作夥伴", "category": "專業服務", "title": "香藥草占卜師・香草宇宙 × 能量植物奇幻星球", "coop": "可合作專業服務轉介與企業客戶引薦（香藥草占卜師・香草宇宙 × 能量植物奇幻星球）", "page_url": "https://event.bymyway.com/curated/wu-you-jing/", "photo_url": ""}, {"name": "周良敦", "identity": "合作夥伴", "category": "專業服務", "title": "一字一佛的國寶級書法家", "coop": "與周良敦的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/zhou-liangdun/", "photo_url": ""}, {"name": "張育慈", "identity": "合作夥伴", "category": "專業服務", "title": "順業肥料資材行 — 彰化溪州．有機肥料與農業資材", "coop": "與張育慈的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/zhang-yu-ci/", "photo_url": ""}, {"name": "施正益", "identity": "合作夥伴", "category": "專業服務", "title": "第 10 級 Google 在地嚮導・彰化網購職業工會理事長", "coop": "與施正益的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/shi-zheng-yi/", "photo_url": "https://event.bymyway.com/curated/real-ai/img/p/19.jpg"}, {"name": "李勳婷 Tiffany", "identity": "合作夥伴", "category": "專業服務", "title": "專注細節的市場實戰派・三道門建築文創旅店創辦人", "coop": "與李勳婷的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/tiffany-lee/", "photo_url": ""}, {"name": "林富郎", "identity": "合作夥伴", "category": "專業服務", "title": "千山律師事務所主持律師（退休法官）", "coop": "可合作專業服務轉介與企業客戶引薦（千山律師事務所主持律師）", "page_url": "https://event.bymyway.com/curated/lin-fulang-muse/", "photo_url": "https://event.bymyway.com/curated/lin-fulang-muse/images/P-01.webp"}, {"name": "蔡丞弘", "identity": "合作夥伴", "category": "專業服務", "title": "台品飲水設備有限公司負責人・商用飲水設備", "coop": "可合作專業服務轉介與企業客戶引薦（商用飲水設備・台品飲水設備有限公司）", "page_url": "https://event.bymyway.com/curated/cai-chenghong-muse/", "photo_url": "https://event.bymyway.com/curated/cai-chenghong-muse/images/hero.webp"}, {"name": "蔡佩茹", "identity": "合作夥伴", "category": "專業服務", "title": "人生有準備，未來更安心 — 慈安山生前契約・傳法禮儀", "coop": "與蔡佩茹的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/tsai-peiru/", "photo_url": ""}, {"name": "蔡瑞穠", "identity": "合作夥伴", "category": "專業服務", "title": "台南命名專家・道家陰陽五術研究院", "coop": "可合作專業服務轉介與企業客戶引薦（台南命名專家・道家陰陽五術研究院）", "page_url": "https://event.bymyway.com/curated/cai-ruinong-muse/", "photo_url": "https://event.bymyway.com/curated/cai-ruinong-muse/images/portrait.webp"}, {"name": "賴維根", "identity": "合作夥伴", "category": "專業服務", "title": "維根蔬食倡導者・數位農產通路講者", "coop": "與賴維根的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/wei-gen/", "photo_url": ""}, {"name": "郭政輝", "identity": "合作夥伴", "category": "專業服務", "title": "左手拿電鑽，右手顧品牌（工程與品牌）", "coop": "工程施作與品牌合作", "page_url": "https://event.bymyway.com/curated/guo-zhenghui-muse/", "photo_url": ""}, {"name": "郭馨文", "identity": "合作夥伴", "category": "專業服務", "title": "萬臨聯合記帳士事務所・輔導 IPO 前整帳服務", "coop": "可合作專業服務轉介與企業客戶引薦（萬臨聯合記帳士事務所・輔導 IPO 前整帳服務）", "page_url": "https://event.bymyway.com/curated/guo-xinwen-muse/", "photo_url": "https://event.bymyway.com/curated/guo-xinwen-muse/images/cover.jpg"}, {"name": "陳建樺", "identity": "合作夥伴", "category": "專業服務", "title": "雨不漏有限公司 — 台南防水治漏，雨停在屋頂外", "coop": "可合作專業服務轉介與企業客戶引薦（雨不漏有限公司 — 台南防水治漏，雨停在屋頂外）", "page_url": "https://event.bymyway.com/curated/chen-jianhua-muse/", "photo_url": "https://event.bymyway.com/curated/chen-jianhua-muse/images/IMG-001.webp"}, {"name": "顏淳峯", "identity": "合作夥伴", "category": "專業服務", "title": "沐森實木地板・台南木地板工程", "coop": "可合作專業服務轉介與企業客戶引薦（沐森實木地板・台南木地板工程）", "page_url": "https://event.bymyway.com/curated/yan-chunfeng-muse/", "photo_url": ""}, {"name": "黃笛軒", "identity": "合作夥伴", "category": "專業服務", "title": "沂盛裝修工程行・拆除工程與統包承接", "coop": "可合作專業服務轉介與企業客戶引薦（沂盛裝修工程行・拆除工程與統包承接）", "page_url": "https://event.bymyway.com/curated/huang-dixuan/", "photo_url": "https://event.bymyway.com/curated/huang-dixuan/images/hero.webp"}, {"name": "李美芬", "identity": "合作夥伴", "category": "政府補助", "title": "政府與企業間最堅實的橋樑", "coop": "可合作政府補助／資源媒合與企業申請輔導引薦（政府與企業間最堅實的橋樑）", "page_url": "https://event.bymyway.com/curated/li-meifen/", "photo_url": "https://event.bymyway.com/curated/li-meifen/images/IMG-001.webp"}, {"name": "范奕騰", "identity": "合作夥伴", "category": "政府補助", "title": "商業創新顧問", "coop": "可合作政府補助／資源媒合與企業申請輔導引薦（商業創新顧問）", "page_url": "https://event.bymyway.com/curated/fan-yiteng/", "photo_url": "https://event.bymyway.com/curated/fan-yiteng/images/IMG-001.webp"}, {"name": "吳泰良", "identity": "合作夥伴", "category": "教育培訓", "title": "南應大應英系助理教授・速意翻譯社顧問", "coop": "英語教學與翻譯合作", "page_url": "https://event.bymyway.com/curated/wu-tailiang-muse/", "photo_url": "https://event.bymyway.com/curated/wu-tailiang-muse/images/hero-booth.webp"}, {"name": "張羽家", "identity": "合作夥伴", "category": "教育培訓", "title": "天籟工作室・占卜師與開運精油調配教學", "coop": "可合作課程、講座與企業培訓引薦（天籟工作室・占卜師與開運精油調配教學）", "page_url": "https://event.bymyway.com/curated/zhang-yujia/", "photo_url": "https://event.bymyway.com/curated/zhang-yujia/images/photo-hero.webp"}, {"name": "李紫妤", "identity": "合作夥伴", "category": "教育培訓", "title": "南豐表演藝術團團長・古典民俗舞蹈", "coop": "可合作課程、講座與企業培訓引薦（南豐表演藝術團團長・古典民俗舞蹈）", "page_url": "https://event.bymyway.com/curated/li-ziyu-muse/", "photo_url": "https://event.bymyway.com/curated/li-ziyu-muse/img/teacher.jpg"}, {"name": "林丁禾", "identity": "合作夥伴", "category": "教育培訓", "title": "藝術孵化實驗室 創辦人", "coop": "可合作課程、講座與企業培訓引薦（藝術孵化實驗室 創辦人）", "page_url": "https://event.bymyway.com/curated/art-lab/", "photo_url": "https://event.bymyway.com/curated/art-lab/images/gallery-space.jpg"}, {"name": "林杰慷", "identity": "合作夥伴", "category": "教育培訓", "title": "生涯 × 職涯 × 財務諮詢師", "coop": "可合作課程、講座與企業培訓引薦（生涯 × 職涯 × 財務諮詢師）", "page_url": "https://event.bymyway.com/curated/lin-jiekang/", "photo_url": "https://event.bymyway.com/curated/lin-jiekang/images/IMG-001.webp"}, {"name": "楊尚儒", "identity": "合作夥伴", "category": "教育培訓", "title": "音樂家・小提琴中提琴 D.M.A.", "coop": "可合作課程、講座與企業培訓引薦（小提琴・中提琴・弦樂團訓練｜台南）", "page_url": "https://event.bymyway.com/curated/yang-shang-ru/", "photo_url": "https://event.bymyway.com/curated/yang-shang-ru/images/P-01.webp"}, {"name": "楊志芳", "identity": "合作夥伴", "category": "教育培訓", "title": "台南應用科技大學應用英語系副教授", "coop": "英語導覽與國際交流合作", "page_url": "https://event.bymyway.com/curated/yang-zhifang-muse/", "photo_url": ""}, {"name": "洪嘉鴻", "identity": "合作夥伴", "category": "教育培訓", "title": "珠算九段、心算十段，高強珠心算數學創辦人", "coop": "可合作協會資源串聯與活動引薦（珠算九段、心算十段，高強珠心算數學創辦人）", "page_url": "https://event.bymyway.com/curated/hong-jiahong-muse/", "photo_url": "https://event.bymyway.com/curated/hong-jiahong-muse/images/hero.webp"}, {"name": "許山本美道子", "identity": "合作夥伴", "category": "教育培訓", "title": "台南應用科技大學 — 現在開始，永遠不嫌晚", "coop": "可合作專業服務轉介與企業客戶引薦（台南應用科技大學 — 現在開始，永遠不嫌晚）", "page_url": "https://event.bymyway.com/curated/xu-shanben-meidaozi-muse/", "photo_url": "https://event.bymyway.com/curated/xu-shanben-meidaozi-muse/images/IMG-001.webp"}, {"name": "詹翔欽", "identity": "合作夥伴", "category": "教育培訓", "title": "虎克船長", "coop": "演講與教育分享合作", "page_url": "https://event.bymyway.com/curated/zhan-xiangqin-muse/", "photo_url": ""}, {"name": "詹霆", "identity": "合作夥伴", "category": "教育培訓", "title": "商業思維・人際關係培訓講師・人生CEO實戰班", "coop": "可合作課程、講座與企業培訓引薦（商業思維・人際關係培訓講師・人生CEO實戰班）", "page_url": "https://event.bymyway.com/curated/asuka-chan/", "photo_url": ""}, {"name": "邱偉晃", "identity": "合作夥伴", "category": "教育培訓", "title": "卡堤咖啡有限公司負責人", "coop": "可合作課程、講座與企業培訓引薦（卡堤咖啡有限公司負責人）", "page_url": "https://event.bymyway.com/curated/qiu-weihuang/", "photo_url": "https://event.bymyway.com/curated/qiu-weihuang/images/hero.webp"}, {"name": "邱錦秀", "identity": "合作夥伴", "category": "教育培訓", "title": "一本初衷，一盞溫暖的燈", "coop": "可合作課程、講座與企業培訓引薦（一本初衷，一盞溫暖的燈）", "page_url": "https://event.bymyway.com/curated/qiu-jinxiu/", "photo_url": "https://event.bymyway.com/curated/qiu-jinxiu/images/img-001-heart-hands.webp"}, {"name": "郝振平", "identity": "合作夥伴", "category": "教育培訓", "title": "照相雞攝影工房創辦人・台南劇場攝影", "coop": "可合作課程、講座與企業培訓引薦（照相雞攝影工房創辦人・台南劇場攝影）", "page_url": "https://event.bymyway.com/curated/hao-zhenping/", "photo_url": "https://event.bymyway.com/curated/hao-zhenping/images/IMG-001.webp"}, {"name": "陳建大明", "identity": "合作夥伴", "category": "教育培訓", "title": "沐光而行", "coop": "可合作課程、講座與企業培訓引薦（沐光而行）", "page_url": "https://event.bymyway.com/curated/chen-jian-daming/", "photo_url": "https://event.bymyway.com/curated/chen-jian-daming/images/img-001.webp"}, {"name": "陳瑋琳", "identity": "合作夥伴", "category": "教育培訓", "title": "大樹教育顧問 專案經理", "coop": "可合作課程、講座與企業培訓引薦（大樹教育顧問 專案經理）", "page_url": "https://event.bymyway.com/curated/sunny/", "photo_url": ""}, {"name": "陳逸凡", "identity": "合作夥伴", "category": "教育培訓", "title": "弈生圍棋負責人・四段圍棋講師", "coop": "可合作課程、講座與企業培訓引薦（弈生圍棋負責人・四段圍棋講師）", "page_url": "https://event.bymyway.com/curated/chen-yifan-muse/", "photo_url": ""}, {"name": "黃秀麗", "identity": "合作夥伴", "category": "教育培訓", "title": "全國古典音樂推廣版主", "coop": "可合作課程、講座與企業培訓引薦（全國古典音樂推廣版主）", "page_url": "https://event.bymyway.com/curated/hsiuli/", "photo_url": "https://event.bymyway.com/curated/hsiuli/portrait.jpg"}, {"name": "廖紫鈴", "identity": "合作夥伴", "category": "聯盟行銷", "title": "華笙廣告工程副理・美樂家會籍顧問", "coop": "可合作聯盟行銷通路與團隊招募引薦（華笙廣告工程副理・美樂家會籍顧問）", "page_url": "https://event.bymyway.com/curated/liao-ziling/", "photo_url": "https://event.bymyway.com/curated/liao-ziling/images/hero.webp"}, {"name": "吳日勤", "identity": "合作夥伴", "category": "行銷品牌", "title": "台灣當代藝術家・東方抽象書寫", "coop": "可合作品牌行銷、內容與曝光專案引薦（台灣當代藝術家・東方抽象書寫）", "page_url": "https://event.bymyway.com/curated/wu-riqin/", "photo_url": "https://event.bymyway.com/curated/wu-riqin/images/img-001-hero-brush.webp"}, {"name": "周語薇", "identity": "合作夥伴", "category": "行銷品牌", "title": "惟爾莉媒體設計工作室・台南品牌設計", "coop": "可合作品牌行銷、內容與曝光專案引薦（惟爾莉媒體設計工作室・台南品牌設計）", "page_url": "https://event.bymyway.com/curated/zhou-yuwei-muse/", "photo_url": "https://event.bymyway.com/curated/zhou-yuwei-muse/img/hero.jpg"}, {"name": "楊智帆", "identity": "合作夥伴", "category": "行銷品牌", "title": "感情語錄作家・網路行銷 @me26cc", "coop": "可合作品牌行銷、內容與曝光專案引薦（感情語錄作家・網路行銷 @me26cc）", "page_url": "https://event.bymyway.com/curated/yang-zhifan-muse/", "photo_url": "https://event.bymyway.com/curated/yang-zhifan-muse/images/cover.webp"}, {"name": "洪誠佑 Lior", "identity": "合作夥伴", "category": "行銷品牌", "title": "愛喝茶的品牌經營者", "coop": "與洪誠佑的專業互補合作、互相引薦客戶", "page_url": "https://event.bymyway.com/curated/lior/", "photo_url": ""}, {"name": "王怡雯", "identity": "合作夥伴", "category": "行銷品牌", "title": "Bella Wang 個人品牌", "coop": "可合作品牌行銷、內容與曝光專案引薦（個人品牌（title未載頭銜））", "page_url": "https://event.bymyway.com/curated/wang-yiwen-muse/", "photo_url": ""}, {"name": "王靖雯", "identity": "合作夥伴", "category": "行銷品牌", "title": "鉑點品牌整合行銷 BODIAN 設計總監", "coop": "可合作品牌行銷、內容與曝光專案引薦（鉑點品牌整合行銷 BODIAN 設計總監）", "page_url": "https://event.bymyway.com/curated/wang-jingwen-muse/", "photo_url": "https://event.bymyway.com/curated/wang-jingwen-muse/images/logo.webp"}, {"name": "葉彤黎", "identity": "合作夥伴", "category": "行銷品牌", "title": "敦品窗飾・窗簾設計與居家軟裝規劃", "coop": "可合作品牌行銷、內容與曝光專案引薦（敦品窗飾・窗簾設計與居家軟裝規劃）", "page_url": "https://event.bymyway.com/curated/ye-tongli/", "photo_url": "https://event.bymyway.com/curated/ye-tongli/images/photo-hero.webp"}, {"name": "許瀞文", "identity": "合作夥伴", "category": "行銷品牌", "title": "明星造型師 yuyu", "coop": "可合作健康美學產品／服務通路與客戶引薦（明星造型師）", "page_url": "https://event.bymyway.com/curated/xu-jingwen-yuyu-muse/", "photo_url": ""}, {"name": "謝京穎", "identity": "合作夥伴", "category": "行銷品牌", "title": "婚禮顧問・瑪樂法創辦人", "coop": "可合作品牌行銷、內容與曝光專案引薦（婚禮顧問・瑪樂法創辦人）", "page_url": "https://event.bymyway.com/curated/xie-jingying/", "photo_url": "https://event.bymyway.com/curated/xie-jingying/images/photo-portrait.webp"}, {"name": "賴耀嘉", "identity": "合作夥伴", "category": "行銷品牌", "title": "攝氏零度影像設計 — 把瞬間，凝結成永恆", "coop": "可合作品牌行銷、內容與曝光專案引薦（攝氏零度影像設計 — 把瞬間，凝結成永恆）", "page_url": "https://event.bymyway.com/curated/lai-yaojia/", "photo_url": "https://event.bymyway.com/curated/lai-yaojia/images/IMG-001.webp"}, {"name": "趙啟弦", "identity": "合作夥伴", "category": "行銷品牌", "title": "寫寫文字・Podcast《寫寫跟你說》", "coop": "可合作品牌行銷、內容與曝光專案引薦（寫寫文字｜把每一天寫下來，再把它說出口）", "page_url": "https://event.bymyway.com/curated/zhao-qixian-muse/", "photo_url": "https://event.bymyway.com/curated/zhao-qixian-muse/images/IMG-001.webp"}, {"name": "鄭樫峯", "identity": "合作夥伴", "category": "行銷品牌", "title": "古鎰統包工程負責人・鐵皮小丸子", "coop": "可合作品牌行銷、內容與曝光專案引薦（古鎰統包工程有限公司負責人）", "page_url": "https://event.bymyway.com/curated/zheng-jianfeng-muse/", "photo_url": "https://event.bymyway.com/curated/zheng-jianfeng-muse/images/hero.webp"}, {"name": "陳佳玲", "identity": "合作夥伴", "category": "行銷品牌", "title": "冷氣好媳婦・億生多有限公司空調規劃", "coop": "可合作品牌行銷、內容與曝光專案引薦（專業空調規劃，值得信賴的好夥伴）", "page_url": "https://event.bymyway.com/curated/chen-jialing-muse/", "photo_url": "https://event.bymyway.com/curated/chen-jialing-muse/images/cover.jpg"}, {"name": "黃兆臣", "identity": "合作夥伴", "category": "行銷品牌", "title": "一一空間製造所主理人", "coop": "可合作品牌行銷、內容與曝光專案引薦（一一空間製造所主理人）", "page_url": "https://event.bymyway.com/curated/huang-zhaochen-muse/", "photo_url": "https://event.bymyway.com/curated/huang-zhaochen-muse/images/glass.webp"}, {"name": "古禹澤", "identity": "合作夥伴", "category": "通路業務", "title": "南方酒館創辦人・蘭花刀主唱 KU", "coop": "餐酒館場地與音樂演出合作", "page_url": "https://event.bymyway.com/curated/gu-yuze-muse/", "photo_url": ""}, {"name": "吳三貴", "identity": "合作夥伴", "category": "通路業務", "title": "南都汽車 TOYOTA 西台南銷售課長", "coop": "新車銷售通路合作", "page_url": "https://event.bymyway.com/curated/wu-sangui-muse/", "photo_url": ""}, {"name": "張敬雍", "identity": "合作夥伴", "category": "通路業務", "title": "雍証豚畜產行負責人・萬頭豬隻的輕資產佈局者", "coop": "可合作通路銷售、經銷與客戶引薦（雍証豚畜產行負責人・萬頭豬隻的輕資產佈局者）", "page_url": "https://event.bymyway.com/curated/zhang-jingyong-muse/", "photo_url": "https://event.bymyway.com/curated/zhang-jingyong-muse/images/portrait.webp"}, {"name": "張玉盞", "identity": "合作夥伴", "category": "通路業務", "title": "把一鍋好湯，端到台南人的桌上", "coop": "可合作通路銷售、經銷與客戶引薦（把一鍋好湯，端到台南人的桌上）", "page_url": "https://event.bymyway.com/curated/zhang-yuzhan/", "photo_url": "https://event.bymyway.com/curated/zhang-yuzhan/images/IMG-001.webp"}, {"name": "張瓊文", "identity": "合作夥伴", "category": "通路業務", "title": "把台灣的好，端上桌（食品/餐桌品牌）", "coop": "可合作專業服務轉介與企業客戶引薦（把台灣的好，端上桌）", "page_url": "https://event.bymyway.com/curated/zhang-qiongwen/", "photo_url": "https://event.bymyway.com/curated/zhang-qiongwen/images/img-001.webp"}, {"name": "李孟哲", "identity": "合作夥伴", "category": "通路業務", "title": "歐格睡眠館・佳里客製化床墊", "coop": "可合作健康美學產品／服務通路與客戶引薦（歐格睡眠館・佳里客製化床墊）", "page_url": "https://event.bymyway.com/curated/li-mengzhe-muse/", "photo_url": "https://event.bymyway.com/curated/li-mengzhe-muse/img/hero.jpg"}, {"name": "李明皇", "identity": "合作夥伴", "category": "通路業務", "title": "管樂工房負責人・樂器維修職人", "coop": "可合作通路銷售、經銷與客戶引薦（管樂工房負責人・樂器維修職人）", "page_url": "https://event.bymyway.com/curated/li-minghuang-muse/", "photo_url": ""}, {"name": "杜泱峻", "identity": "合作夥伴", "category": "通路業務", "title": "煦多甜點禮盒主理人・金城青商 2025 會長", "coop": "甜點禮盒通路與青商資源合作", "page_url": "https://event.bymyway.com/curated/du-yangjun-muse/", "photo_url": "https://event.bymyway.com/curated/du-yangjun-muse/images/cover.jpg"}, {"name": "林仁超", "identity": "合作夥伴", "category": "通路業務", "title": "樂活繡創意刺繡創辦人・一件也繡的台南電腦刺繡", "coop": "可合作品牌行銷、內容與曝光專案引薦（樂活繡創意刺繡創辦人・一件也繡的台南電腦刺繡）", "page_url": "https://event.bymyway.com/curated/lin-renchao-muse/", "photo_url": ""}, {"name": "林宜宏", "identity": "合作夥伴", "category": "通路業務", "title": "明林蕾絲第三代・讓蕾絲成為主角", "coop": "可合作課程、講座與企業培訓引薦（明林蕾絲第三代・讓蕾絲成為主角）", "page_url": "https://event.bymyway.com/curated/lin-yihong-muse/", "photo_url": ""}, {"name": "楊力瑜", "identity": "合作夥伴", "category": "通路業務", "title": "Coffee Sind 主理人（2026世界百大咖啡館第36名）", "coop": "可合作通路銷售、經銷與客戶引薦（2026 世界百大咖啡館全球第 36 名）", "page_url": "https://event.bymyway.com/curated/coffee-sind-muse/", "photo_url": "https://event.bymyway.com/curated/coffee-sind-muse/images/r01.webp"}, {"name": "楊朝欽", "identity": "合作夥伴", "category": "通路業務", "title": "立野汽車服務中心・安南在地修護", "coop": "可合作通路銷售、經銷與客戶引薦（立野汽車服務中心・安南在地修護）", "page_url": "https://event.bymyway.com/curated/yang-chaoqin-muse/", "photo_url": ""}, {"name": "郭峯志", "identity": "合作夥伴", "category": "通路業務", "title": "峯億車業 FENGYI AUTO・嚴選中古車與高價收購", "coop": "可合作通路銷售、經銷與客戶引薦（峯億車業 FENGYI AUTO・嚴選中古車與高價收購）", "page_url": "https://event.bymyway.com/curated/guo-fengzhi-muse/", "photo_url": "https://event.bymyway.com/curated/guo-fengzhi-muse/images/hero.webp"}, {"name": "郭育銘", "identity": "合作夥伴", "category": "通路業務", "title": "大風嶺茶業・梅山太和茶農", "coop": "茶葉產品通路與溯源合作", "page_url": "https://event.bymyway.com/curated/guo-yuming-muse/", "photo_url": ""}, {"name": "陳坤成", "identity": "合作夥伴", "category": "通路業務", "title": "新港社區合作社・蘇班長安心石斑品牌", "coop": "可合作品牌行銷、內容與曝光專案引薦（從台積電工程師到石斑魚復仇者聯盟）", "page_url": "https://event.bymyway.com/curated/chen-kuncheng-muse/", "photo_url": ""}, {"name": "馬瑞鴻", "identity": "合作夥伴", "category": "通路業務", "title": "店面戰神小馬哥｜33 年，我在街頭幫夢想找一個門牌", "coop": "可合作通路銷售、經銷與客戶引薦（店面戰神小馬哥｜33 年，我在街頭幫夢想找一個門牌）", "page_url": "https://event.bymyway.com/curated/rueihungma/", "photo_url": "https://event.bymyway.com/curated/rueihungma/images/hero.webp"}, {"name": "魏江煌", "identity": "合作夥伴", "category": "通路業務", "title": "薑黃・高雄中古車｜只賣好車，讓時間證明一切", "coop": "可合作通路銷售、經銷與客戶引薦（薑黃・高雄中古車｜只賣好車，讓時間證明一切）", "page_url": "https://event.bymyway.com/curated/wei-jianghuang-muse/", "photo_url": "https://event.bymyway.com/curated/wei-jianghuang-muse/images/R-hero.webp"}, {"name": "黃士恒", "identity": "合作夥伴", "category": "通路業務", "title": "毛飲樂 寵物飲料推廣・台南", "coop": "可合作健康美學產品／服務通路與客戶引薦（毛飲樂 寵物飲料推廣・台南）", "page_url": "https://event.bymyway.com/curated/huang-shiheng-muse/", "photo_url": "https://event.bymyway.com/curated/huang-shiheng-muse/images/P-00.webp"}, {"name": "黃玠瑛", "identity": "合作夥伴", "category": "通路業務", "title": "舞台燈光音控總監・昇億嚮度國際有限公司負責人", "coop": "可合作通路銷售、經銷與客戶引薦（舞台燈光音控總監・昇億嚮度國際有限公司負責人）", "page_url": "https://event.bymyway.com/curated/huang-jieying-muse/", "photo_url": ""}, {"name": "劉國元", "identity": "合作夥伴", "category": "顧問策略", "title": "安欣理賠顧問團隊代表人——理賠找安欣 有老劉最放心", "coop": "可合作企業顧問、策略規劃與轉介諮詢（安欣理賠顧問團隊代表人——理賠找安欣 有老劉最放心）", "page_url": "https://event.bymyway.com/curated/liu-guoyuan/", "photo_url": "https://event.bymyway.com/curated/liu-guoyuan/images/hero.webp"}, {"name": "宋映璇", "identity": "合作夥伴", "category": "顧問策略", "title": "昇陽資產管理董事長・永義房屋運河安平加盟店負責人", "coop": "可合作專業服務轉介與企業客戶引薦（昇陽資產管理董事長・永義房屋運河安平加盟店負責人）", "page_url": "https://event.bymyway.com/curated/song-yingxuan-muse/", "photo_url": "https://event.bymyway.com/curated/song-yingxuan-muse/images/canal.jpg"}, {"name": "康文彬", "identity": "合作夥伴", "category": "顧問策略", "title": "律師・企業顧問/加盟合約/強制執行", "coop": "可合作企業顧問、策略規劃與轉介諮詢（企業顧問・加盟合約・強制執行）", "page_url": "https://event.bymyway.com/curated/kang-wenbin-muse/", "photo_url": "https://event.bymyway.com/curated/kang-wenbin-muse/kang-real.webp"}, {"name": "林信宏", "identity": "合作夥伴", "category": "顧問策略", "title": "智匯保經行銷總監・真鑽鈦金分會產險代表", "coop": "可合作品牌行銷、內容與曝光專案引薦（智匯保經行銷總監・真鑽鈦金分會產險代表）", "page_url": "https://event.bymyway.com/curated/lin-xinhong-muse/", "photo_url": "https://event.bymyway.com/curated/lin-xinhong-muse/images/portrait.jpg"}, {"name": "蔡佩靜", "identity": "合作夥伴", "category": "顧問策略", "title": "蓋洛普認證全球優勢教練", "coop": "可合作企業顧問、策略規劃與轉介諮詢（蓋洛普認證全球優勢教練）", "page_url": "https://event.bymyway.com/curated/sara-tsai/", "photo_url": "https://event.bymyway.com/curated/sara-tsai/images/hero.webp"}, {"name": "鄭綉美", "identity": "合作夥伴", "category": "顧問策略", "title": "保險理賠顧問 — 理賠這條路，我陪你一起走", "coop": "可合作企業顧問、策略規劃與轉介諮詢（保險理賠顧問 — 理賠這條路，我陪你一起走）", "page_url": "https://event.bymyway.com/curated/xiumei/", "photo_url": "https://event.bymyway.com/curated/xiumei/assets/hero.jpg"}, {"name": "陳千禾", "identity": "合作夥伴", "category": "顧問策略", "title": "水兵 Riley・壽險顧問・《中年勇敢轉職，經營你的人生》作者", "coop": "可合作企業顧問、策略規劃與轉介諮詢（壽險顧問．不推銷，只陪你把風險想清楚）", "page_url": "https://event.bymyway.com/curated/chen-qianhe/", "photo_url": "https://event.bymyway.com/curated/riley-che/assets/riley-hero.webp"}, {"name": "陳穗青", "identity": "合作夥伴", "category": "顧問策略", "title": "財富傳承顧問・錠嵂保險經紀人襄理", "coop": "可合作企業顧問、策略規劃與轉介諮詢（財富傳承顧問・錠嵂保險經紀人襄理）", "page_url": "https://event.bymyway.com/curated/chen-suiqing-muse/", "photo_url": "https://event.bymyway.com/curated/chen-suiqing-muse/hero.jpg"}, {"name": "黃智宏", "identity": "合作夥伴", "category": "顧問策略", "title": "台新新光金控・紅利點數與信用卡商戶服務", "coop": "信用卡商戶與點數整合合作", "page_url": "https://event.bymyway.com/curated/huang-zhihong-muse/", "photo_url": ""}];
+const CATS = ["政府補助","AI／數位轉型","行銷品牌","顧問策略","專業服務","聯盟行銷","教育培訓","健康母嬰","通路業務","協會資源"];
+const IDS = ["核心隊員","顧問師天團","合作夥伴"];
+const MODES = ["互相引薦客戶","共同開發產品","一起辦課程活動","通路合作","專案組隊","請教專業","先認識"];
+const $ = s => document.querySelector(s);
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const keyOf = p => (p.name||"")+"|"+(p.page_url||"");
+const selected = new Map(); // key -> {person, tags:Set, mode:""}
+let curCat = "全部", curId = "全部", curKw = "", curChoice = "";
+
+function iniHTML(p){ return '<div class="ini">'+esc((p.name||"?").trim().charAt(0))+'</div>'; }
+function photoHTML(p){
+  if(p.photo_url) return '<img src="'+esc(p.photo_url)+'" alt="'+esc(p.name)+'" loading="lazy" onerror="this.outerHTML=window.__ini(this.dataset.n)" data-n="'+esc(p.name)+'">';
+  return iniHTML(p);
+}
+window.__ini = n => '<div class="ini">'+esc(String(n||"?").trim().charAt(0))+'</div>';
+function idBadge(id){
+  const cls = id==="核心隊員" ? "id-core" : id==="顧問師天團" ? "id-advisor" : "id-partner";
+  return '<span class="badge '+cls+'">'+esc(id||"合作夥伴")+'</span>';
+}
+
+/* ---------- 第一屏：統計與照片牆 ---------- */
+function renderHero(){
+  var _sr=$("#statRoster"); if(_sr) _sr.textContent = ROSTER.length + " 位";
+  const withPhoto = ROSTER.filter(p=>p.photo_url).slice(0,24);
+  const wall = $("#photoWall");
+  if(withPhoto.length){
+    wall.innerHTML = withPhoto.map(p=>'<div class="tile"><img src="'+esc(p.photo_url)+'" alt="'+esc(p.name)+'" loading="lazy" onerror="this.outerHTML=window.__ini(this.dataset.n)" data-n="'+esc(p.name)+'"></div>').join("");
+    $("#wallCap").textContent = "照片牆裡的每一張臉，都是人才庫裡真實的人。下面每一位，你都可以直接勾選。";
+  }else if(ROSTER.length){
+    wall.innerHTML = ROSTER.slice(0,24).map(p=>'<div class="tile">'+iniHTML(p)+'</div>').join("");
+    $("#wallCap").textContent = "下面每一位人才，你都可以直接勾選進你的隊伍。";
+  }else{
+    wall.innerHTML = ""; $("#wallCap").textContent = "";
+  }
+  const words = CATS.concat(["互相引薦","共同開發","組隊提案","1+1 大於 2","來合作不是來競爭"]);
+  const line = words.map(w=>"✦ "+w).join("　")+"　";
+  $("#mqTrack").textContent = line + line;
+}
+
+/* ---------- 篩選 ---------- */
+function renderChips(){
+  const catCount = c => ROSTER.filter(p=>p.category===c).length;
+  $("#catChips").innerHTML = ["全部"].concat(CATS).map(c=>{
+    const n = c==="全部" ? ROSTER.length : catCount(c);
+    return '<button type="button" class="chip'+(curCat===c?" on":"")+'" data-cat="'+esc(c)+'">'+esc(c)+' <span class="cnt">'+n+'</span></button>';
+  }).join("");
+  $("#idChips").innerHTML = ["全部"].concat(IDS).map(i=>{
+    const n = i==="全部" ? ROSTER.length : ROSTER.filter(p=>p.identity===i).length;
+    return '<button type="button" class="chip'+(curId===i?" on":"")+'" data-id="'+esc(i)+'">'+esc(i)+' <span class="cnt">'+n+'</span></button>';
+  }).join("");
+  document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{curCat=b.dataset.cat;renderChips();renderCards(true);});
+  document.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{curId=b.dataset.id;renderChips();renderCards(true);});
+}
+function filtered(){
+  const kw = curKw.trim().toLowerCase();
+  return ROSTER.filter(p=>{
+    if(curCat!=="全部" && p.category!==curCat) return false;
+    if(curId!=="全部" && p.identity!==curId) return false;
+    if(kw){
+      const hay = [p.name,p.title,p.category,p.coop,p.identity].join(" ").toLowerCase();
+      if(!hay.includes(kw)) return false;
+    }
+    return true;
+  });
+}
+function pickBtns(p){
+  const sel = selected.get(keyOf(p));
+  const tags = sel ? sel.tags : new Set();
+  return ["欣賞","想合作","想認識"].map(t=>
+    '<button type="button" class="pick'+(tags.has(t)?" on":"")+'" data-pick="'+esc(t)+'" data-key="'+esc(keyOf(p))+'">'+(tags.has(t)?"✓ ":"")+t+'</button>'
+  ).join("");
+}
+function cardHTML(p, extra){
+  return '<article class="pcard">'
+    + '<div class="ph">'+photoHTML(p)+'</div>'
+    + '<div class="bd">'
+    + (extra||"")
+    + '<div class="nm">'+esc(p.name)+'</div>'
+    + '<div class="badges">'+idBadge(p.identity)+'<span class="badge cat">'+esc(p.category||"")+'</span></div>'
+    + (p.title?'<div class="ttl">'+esc(p.title)+'</div>':"")
+    + (p.coop?'<div class="coop"><b>適合合作：</b>'+esc(p.coop)+'</div>':"")
+    + (p.page_url?'<a class="plink" href="'+esc(p.page_url)+'" target="_blank" rel="noopener">看個人頁 →</a>':"")
+    + '<div class="pick-row">'+pickBtns(p)+'</div>'
+    + '</div></article>';
+}
+function bindPicks(scope){
+  scope.querySelectorAll("[data-pick]").forEach(b=>{
+    b.onclick = ()=>{
+      const p = ROSTER.find(x=>keyOf(x)===b.dataset.key);
+      if(!p) return;
+      togglePick(p, b.dataset.pick);
+    };
+  });
+}
+let showLimit = 24;
+function renderCards(reset){
+  if(reset) showLimit = 24;
+  const list = filtered();
+  const shown = list.slice(0, showLimit);
+  $("#resultLine").textContent = "目前顯示 "+shown.length+"／"+list.length+" 位人才（人才庫共 "+ROSTER.length+" 位）。點按鈕就能把人勾進你的隊伍。";
+  $("#cardGrid").innerHTML = shown.map(p=>cardHTML(p)).join("");
+  $("#emptyNote").style.display = list.length ? "none" : "block";
+  const mb = $("#moreBtn");
+  if(mb){ mb.style.display = list.length>showLimit ? "inline-block" : "none";
+    mb.textContent = "看更多人才（還有 "+(list.length-showLimit)+" 位）";
+    mb.onclick = ()=>{ showLimit += 24; renderCards(); }; }
+  bindPicks($("#cardGrid"));
+}
+
+/* ---------- 勾選與合作方式 ---------- */
+let pendingModePerson = null;
+function togglePick(p, tag){
+  const k = keyOf(p);
+  let sel = selected.get(k);
+  if(sel && sel.tags.has(tag)){
+    sel.tags.delete(tag);
+    if(tag==="想合作") sel.mode = "";
+    if(sel.tags.size===0) selected.delete(k);
+    refreshAll(); return;
+  }
+  if(tag==="想合作"){
+    pendingModePerson = p;
+    $("#modeTitle").textContent = "想跟 "+p.name+" 怎麼合作？";
+    $("#modeDesc").textContent = (p.title?p.title+"。":"")+"選一種合作方式，會一起寫進你的組局簡報。";
+    $("#modeGrid").innerHTML = MODES.map(m=>'<button type="button" class="mode" data-mode="'+esc(m)+'">'+esc(m)+'</button>').join("");
+    document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{
+      addPick(pendingModePerson,"想合作",b.dataset.mode);
+      $("#modeMask").classList.remove("open");
+    });
+    $("#modeMask").classList.add("open");
+    return;
+  }
+  addPick(p, tag, "");
+}
+function addPick(p, tag, mode){
+  const k = keyOf(p);
+  let sel = selected.get(k);
+  if(!sel){ sel = {person:p, tags:new Set(), mode:""}; selected.set(k, sel); }
+  sel.tags.add(tag);
+  if(mode) sel.mode = mode;
+  refreshAll();
+}
+$("#modeClose").onclick = ()=>$("#modeMask").classList.remove("open");
+$("#modeMask").addEventListener("click", e=>{ if(e.target.id==="modeMask") e.currentTarget.classList.remove("open"); });
+
+/* ---------- 已選清單、圓桌、分散度 ---------- */
+function refreshAll(){
+  renderCards();
+  if(lastMatches.length) renderMatches(false);
+  renderTeam(); renderBrief();
+}
+function renderTeam(){
+  const list = [...selected.values()];
+  $("#tbCount").textContent = list.length;
+  $("#drawerList").innerHTML = list.length ? list.map(sel=>{
+    const p = sel.person;
+    const tags = [...sel.tags].join("、") + (sel.mode ? "（"+sel.mode+"）" : "");
+    return '<div class="sel-item"><div class="sn">'+esc(p.name)+'</div>'
+      + '<div class="sm">'+esc(p.identity||"")+'｜'+esc(p.category||"")+(p.title?"｜"+esc(p.title):"")+'</div>'
+      + '<div class="tags">'+esc(tags)+'</div>'
+      + '<button type="button" data-remove="'+esc(keyOf(p))+'">移除</button></div>';
+  }).join("") : '<p style="font-size:21px;color:#cfc9b8;margin-top:16px">還沒有勾選任何人。先去挑幾位你欣賞、想合作、想認識的人。</p>';
+  document.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{ selected.delete(b.dataset.remove); refreshAll(); });
+
+  const rt = $("#roundTable");
+  if(!list.length){
+    rt.innerHTML = '<div class="rt-empty">你的夢幻團隊圓桌還是空的。<br>勾選人才之後，他們會圍坐在這裡，中間的位置留給你。</div>';
+  }else{
+    const seats = list.slice(0,12).map((sel,i,arr)=>{
+      const ang = (i/arr.length)*Math.PI*2 - Math.PI/2;
+      const x = 50 + Math.cos(ang)*41, y = 50 + Math.sin(ang)*41;
+      const p = sel.person;
+      const ava = p.photo_url
+        ? '<img src="'+esc(p.photo_url)+'" alt="'+esc(p.name)+'" onerror="this.outerHTML=window.__ini(this.dataset.n)" data-n="'+esc(p.name)+'">'
+        : iniHTML(p);
+      return '<div class="rt-seat" style="left:'+x+'%;top:'+y+'%"><div class="ava">'+ava+'</div><div class="rn">'+esc(p.name)+'</div></div>';
+    }).join("");
+    const more = list.length>12 ? '<div class="rt-seat" style="left:50%;top:96%"><div class="rn">還有 '+(list.length-12)+' 位在已選清單裡</div></div>' : "";
+    rt.innerHTML = seats + more + '<div class="rt-center">你的位置<span style="font-size:20px;font-weight:800">組局的人，就是你</span></div>';
+  }
+
+  const counts = {};
+  list.forEach(sel=>{ const c = sel.person.category||"其他"; counts[c]=(counts[c]||0)+1; });
+  const entries = Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+  const max = entries.length ? entries[0][1] : 1;
+  $("#divRows").innerHTML = entries.map(([c,n])=>
+    '<div class="div-row"><div class="dl">'+esc(c)+'</div><div class="div-bar"><i style="width:'+Math.round(n/max*100)+'%"></i></div><div class="dn">'+n+' 人</div></div>'
+  ).join("");
+  const adv = $("#divAdvice");
+  if(!list.length){
+    adv.textContent = "還沒有勾選任何人。先到上面挑幾位你欣賞、想合作、想認識的人，這裡就會開始幫你看組合。";
+  }else if(entries.length===1){
+    adv.textContent = "目前隊伍全部集中在「"+entries[0][0]+"」。同行互相打氣很好，但要拿下市場，建議再補 2 到 3 種互補專業，例如行銷品牌、通路業務或顧問策略，讓隊伍能互相引薦、打包服務。";
+  }else if(entries[0][1] >= Math.ceil(list.length*0.6) && list.length>=4){
+    const lack = CATS.filter(c=>!counts[c]).slice(0,3).join("、");
+    adv.textContent = "隊伍有點集中在「"+entries[0][0]+"」（"+entries[0][1]+" 人）。可以考慮補上還沒有的專業："+lack+"，分散度會更好，互相引薦的機會也更多。";
+  }else if(list.length<4){
+    adv.textContent = "已經有 "+list.length+" 位隊友，分散度不錯。再補到 5 到 6 位不同專業，組隊談合作與提案都會更有份量。";
+  }else{
+    adv.textContent = "這支隊伍有 "+list.length+" 人、橫跨 "+entries.length+" 種專業，分散度健康。不同專業面對不同顧客，正好可以互相引薦、打包加乘。";
+  }
+}
+$("#openDrawer").onclick = ()=>{ $("#drawer").classList.add("open"); };
+$("#drawerClose").onclick = ()=>$("#drawer").classList.remove("open");
+$("#drawerMask").onclick = ()=>$("#drawer").classList.remove("open");
+$("#drawerCta").onclick = ()=>$("#drawer").classList.remove("open");
+
+/* ---------- AI 媒合（規則邏輯） ---------- */
+const EXAMPLES = [
+  {label:"胎毛筆", skill:"胎毛筆製作", cust:"新手爸媽", goal:"接到更多訂單"},
+  {label:"嬰兒車", skill:"嬰兒車與嬰兒用品", cust:"孕婦與新手爸媽", goal:"打開通路、互相引薦"},
+  {label:"月子餐", skill:"月子餐配送", cust:"產後媽媽", goal:"穩定客源、異業合作"},
+  {label:"企業講師", skill:"企業培訓講師", cust:"企業主與主管", goal:"接到更多企業課程"},
+  {label:"餐飲品牌", skill:"餐飲品牌經營", cust:"外食族與家庭客", goal:"展店與品牌曝光"},
+  {label:"美容師", skill:"美容美體服務", cust:"愛美女性", goal:"穩定預約、提高客單價"},
+  {label:"政府補助提案", skill:"政府補助提案", cust:"中小企業主", goal:"組隊提案、提高通過機會"},
+  {label:"AI 導入", skill:"AI 工具導入顧問", cust:"中小企業主", goal:"接到企業導入案"}
+];
+const RULES = [
+  {keys:["胎毛","嬰兒","月子","孕","寶寶","母嬰","親子","早教","兒童","媽媽","產後","新手爸媽"],
+   cust:"孕婦與新手爸媽",
+   cats:["健康母嬰","教育培訓","聯盟行銷","行銷品牌","通路業務"],
+   why:"你們面對的是同一群顧客：孕婦與新手爸媽。行業不同、顧客相同，正好互相引薦。"},
+  {keys:["補助","政府","提案","計畫","sbir","sbtr"],
+   cust:"想申請政府資源的中小企業主",
+   cats:["政府補助","顧問策略","AI／數位轉型","專業服務","協會資源"],
+   why:"政府補助案靠的是完整隊伍：補助顧問、數位轉型、行銷與專業服務一起上場，提案競爭力完全不同。"},
+  {keys:["ai","人工智慧","數位","轉型","自動化","系統","軟體","導入"],
+   cust:"想升級的中小企業主",
+   cats:["AI／數位轉型","顧問策略","行銷品牌","專業服務","教育培訓"],
+   why:"企業導入 AI 之後，還需要策略、行銷與培訓接手，專業互補，打包成完整方案更好賣。"},
+  {keys:["餐飲","餐廳","美食","咖啡","飲料","烘焙","食品"],
+   cust:"外食族與家庭客",
+   cats:["行銷品牌","通路業務","聯盟行銷","AI／數位轉型","顧問策略"],
+   why:"餐飲要的是曝光、通路與回頭客，行銷與通路夥伴能把客人一批一批送進來。"},
+  {keys:["美容","美髮","美甲","美睫","皮膚","保養","美體","紋繡"],
+   cust:"愛美女性",
+   cats:["行銷品牌","聯盟行銷","教育培訓","通路業務","健康母嬰"],
+   why:"美容的顧客重視信任與口碑，行銷、聯盟與教學夥伴能幫你把預約排滿、把客單價拉高。"},
+  {keys:["講師","課程","培訓","教育","教學","顧問","教練"],
+   cust:"企業主與想成長的個人",
+   cats:["教育培訓","行銷品牌","協會資源","顧問策略","聯盟行銷"],
+   why:"講師需要舞台與招生通路，協會資源與行銷夥伴能把課程送到對的人面前。"},
+  {keys:["房","地產","裝修","裝潢","工程","建築","空調","水電"],
+   cust:"買房與裝修的家庭",
+   cats:["專業服務","通路業務","行銷品牌","聯盟行銷","顧問策略"],
+   why:"買房、裝修、入住是一條鏈，鏈上每個專業都能把顧客交給下一個人。"},
+  {keys:["保險","理財","財務","會計","法律","律師","地政"],
+   cust:"重視資產安全的家庭與企業主",
+   cats:["專業服務","顧問策略","聯盟行銷","協會資源","行銷品牌"],
+   why:"專業服務靠信任成交，顧問與協會夥伴的背書，能讓顧客更快放心交給你。"}
+];
+const DEFAULT_RULE = {cust:"你想服務的顧客族群",
+  cats:["顧問策略","行銷品牌","聯盟行銷","通路業務","協會資源"],
+  why:"先補上策略、行銷、聯盟與通路這四種互補專業，你的事業就有了被看見與被引薦的管道。"};
+let lastMatches = [];
+function runMatch(){
+  const skill = $("#aiSkill").value.trim(), cust = $("#aiCust").value.trim(), goal = $("#aiGoal").value.trim();
+  const text = (skill+" "+cust+" "+goal).toLowerCase();
+  const rule = RULES.find(r=>r.keys.some(k=>text.includes(k.toLowerCase()))) || DEFAULT_RULE;
+  const scored = ROSTER.map(p=>{
+    let score = 0; const reasons = [];
+    const ci = rule.cats.indexOf(p.category);
+    if(ci>=0){ score += (rule.cats.length-ci)*10; }
+    const hay = [p.name,p.title,p.coop,p.category].join(" ").toLowerCase();
+    const hitKeys = rule.keys ? rule.keys.filter(k=>hay.includes(k.toLowerCase())) : [];
+    if(hitKeys.length){ score += 26; reasons.push("共同顧客"); }
+    if(skill && hay.includes(skill.toLowerCase())) score += 8;
+    if(p.identity==="顧問師天團") score += 6;
+    if(p.identity==="核心隊員") score += 4;
+    if(selected.has(keyOf(p))) score -= 3;
+    return {p, score, reasons, ci};
+  }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
+  const picked = [], perCat = {};
+  for(const x of scored){
+    if(picked.length>=6) break;
+    const c = x.p.category;
+    if((perCat[c]||0)>=2 && picked.length>=4) continue;
+    perCat[c]=(perCat[c]||0)+1; picked.push(x);
+  }
+  if(picked.length<5){
+    for(const x of scored){ if(picked.length>=5) break; if(!picked.includes(x)) picked.push(x); }
+  }
+  lastMatches = picked.map(x=>{
+    const p = x.p;
+    let reason;
+    if(x.reasons.includes("共同顧客")){
+      reason = "<b>共同顧客：</b>他服務的也是"+esc(cust||rule.cust)+"。"+esc(rule.why);
+    }else if(x.ci===0){
+      reason = "<b>專業互補：</b>「"+esc(p.category)+"」正是你現在最缺的那一塊。"+esc(rule.why);
+    }else{
+      reason = "<b>打包加乘：</b>把你的"+esc(skill||"專業")+"跟他的「"+esc(p.category)+"」包在一起，對"+esc(cust||rule.cust)+"就是一套完整方案，客單價與信任感一起提高。";
+    }
+    if(goal) reason += " 對你的目標「"+esc(goal)+"」，這位夥伴能直接幫上忙。";
+    return {p, reason};
+  });
+  renderMatches(true);
+}
+function renderMatches(scroll){
+  const box = $("#aiResult");
+  if(!lastMatches.length){
+    box.innerHTML = '<div class="empty-note">目前人才庫裡還沒有適合媒合的人選。換個說法再試，或先依分類自己挑。</div>';
+    return;
+  }
+  box.innerHTML = '<p class="result-line">媒合建議：為你挑出 '+lastMatches.length+' 位。逐位看推薦理由，適合的就加入你的隊伍。</p>'
+    + '<p style="margin-bottom:22px"><button class="btn" type="button" id="addAll">一鍵全加入我的隊伍</button></p>'
+    + '<div class="cards">' + lastMatches.map(m=>cardHTML(m.p,
+        '<div><span class="match-tag">媒合建議</span><div class="reason">'+m.reason+'</div></div>')).join("") + '</div>';
+  bindPicks(box);
+  $("#addAll").onclick = ()=>{
+    lastMatches.forEach(m=>{
+      const k = keyOf(m.p);
+      let sel = selected.get(k);
+      if(!sel){ sel = {person:m.p, tags:new Set(), mode:""}; selected.set(k, sel); }
+      sel.tags.add("想合作"); if(!sel.mode) sel.mode = "先認識";
+    });
+    refreshAll();
+    document.querySelector("#team").scrollIntoView({behavior:"smooth"});
+  };
+  if(scroll) box.scrollIntoView({behavior:"smooth", block:"start"});
+}
+$("#aiGo").onclick = runMatch;
+$("#exRow").innerHTML = EXAMPLES.map((e,i)=>'<button type="button" class="chip" data-ex="'+i+'">'+esc(e.label)+'</button>').join("");
+document.querySelectorAll("[data-ex]").forEach(b=>b.onclick=()=>{
+  const e = EXAMPLES[Number(b.dataset.ex)];
+  $("#aiSkill").value = e.skill; $("#aiCust").value = e.cust; $("#aiGoal").value = e.goal;
+  runMatch();
+});
+
+/* ---------- 母嬰生態圈 ---------- */
+const ECO = [
+  {name:"嬰兒車", desc:"寶寶出生前，爸媽先買嬰兒車。賣嬰兒車的人，最早接觸到新手爸媽，手上有一整批即將生產的顧客名單。"},
+  {name:"月子餐", desc:"生產後第一個月，月子餐天天送到家。送餐的人最清楚媽媽的身體狀況與寶寶的成長節奏，信任感最強。"},
+  {name:"胎毛筆", desc:"寶寶滿月剃胎毛，做成胎毛筆留念。這是一生一次的紀念消費，爸媽願意花錢，也願意分享給朋友。"},
+  {name:"嬰兒游泳", desc:"寶寶幾個月大開始游泳課，爸媽每週固定報到。這是高頻接觸點，最適合互相介紹其他母嬰服務。"},
+  {name:"早教", desc:"一歲前後開始早期教育，爸媽最在意寶寶的發展。早教老師的一句推薦，爸媽幾乎都會聽。"},
+  {name:"兒童繪畫音樂", desc:"三歲以後學繪畫、學音樂，是長期課程。學才藝的家庭，消費力與教育意識都高。"},
+  {name:"親子攝影", desc:"滿月照、週歲照、全家福，爸媽每個里程碑都想留念。攝影師接觸到的，正是最捨得花錢的時刻。"},
+  {name:"DIY 遊戲", desc:"親子 DIY 與遊戲活動，把爸媽聚在一起。活動現場，就是所有母嬰行業互相引薦的舞台。"}
+];
+function renderEco(){
+  const circle = $("#ecoCircle");
+  const nodes = ECO.map((e,i)=>{
+    const ang = (i/ECO.length)*Math.PI*2 - Math.PI/2;
+    const x = 50 + Math.cos(ang)*42, y = 50 + Math.sin(ang)*42;
+    return '<button type="button" class="eco-node'+(i===0?" on":"")+'" data-eco="'+i+'" style="left:'+x+'%;top:'+y+'%">'+esc(e.name)+'</button>';
+  }).join("");
+  circle.innerHTML = nodes + '<div class="eco-center">孕婦與<br>新手爸媽</div>';
+  const show = i=>{
+    document.querySelectorAll("[data-eco]").forEach(b=>b.classList.toggle("on", Number(b.dataset.eco)===i));
+    $("#ecoInfo").innerHTML = "<h3>"+esc(ECO[i].name)+"</h3><p>"+esc(ECO[i].desc)+"</p>"
+      + '<div class="same">行業不同，顧客相同：都是孕婦與新手爸媽。互相引薦，顧客不用重新找，信任不用重新建立。</div>';
+  };
+  document.querySelectorAll("[data-eco]").forEach(b=>b.onclick=()=>show(Number(b.dataset.eco)));
+  show(0);
+}
+
+/* ---------- 政府補助跳轉 ---------- */
+$("#govJump").onclick = ()=>{
+  curCat = "政府補助"; renderChips(); renderCards(true);
+  document.querySelector("#find").scrollIntoView({behavior:"smooth"});
+};
+
+/* ---------- CTA 與組局簡報 ---------- */
+document.querySelectorAll("[data-choice]").forEach(b=>b.onclick=()=>{
+  curChoice = b.dataset.choice;
+  document.querySelectorAll("[data-choice]").forEach(x=>x.classList.toggle("on", x===b));
+  renderBrief();
+});
+["fName","fSkill","fCust","fGoal","fBring"].forEach(id=>$("#"+id).addEventListener("input", renderBrief));
+function renderBrief(){
+  const v = id => $("#"+id).value.trim();
+  const list = [...selected.values()];
+  const lines = [];
+  lines.push("【組局簡報】人才資源合作邀請");
+  lines.push("我的想法：" + (curChoice || "（還沒選，先聊聊）"));
+  lines.push("姓名：" + (v("fName") || "（未填）"));
+  lines.push("我的專業：" + (v("fSkill") || "（未填）"));
+  lines.push("我的顧客族群：" + (v("fCust") || "（未填）"));
+  lines.push("我的目標：" + (v("fGoal") || "（未填）"));
+  lines.push("我能帶來的專長：" + (v("fBring") || "（未填）"));
+  lines.push("");
+  if(list.length){
+    lines.push("我想組隊的人（共 "+list.length+" 位）：");
+    list.forEach((sel,i)=>{
+      const p = sel.person;
+      const tags = [...sel.tags].join("、") + (sel.mode ? "，合作方式："+sel.mode : "");
+      lines.push((i+1)+". "+p.name+"｜"+(p.identity||"")+"｜"+(p.category||"")+(p.title?"｜"+p.title:"")+"｜"+tags);
+    });
+  }else{
+    lines.push("我想組隊的人：還沒勾選，想先聽聽建議。");
+  }
+  lines.push("");
+  lines.push("市場這麼大，唯有合作拿得下。請透過大樹教練官網 https://www.bymyway.com/ 與我聯絡，謝謝。");
+  $("#brief").value = lines.join("\n");
+}
+$("#copyBrief").onclick = async ()=>{
+  const ta = $("#brief");
+  try{ await navigator.clipboard.writeText(ta.value); }
+  catch(e){ ta.select(); document.execCommand("copy"); }
+  const ok = $("#copyOk"); ok.style.display = "inline";
+  setTimeout(()=>ok.style.display="none", 3000);
+};
+
+/* ---------- 搜尋與導覽圓點 ---------- */
+$("#kw").addEventListener("input", e=>{ curKw = e.target.value; renderCards(true); });
+const dotLinks = document.querySelectorAll(".dots a");
+window.addEventListener("scroll", ()=>{
+  let current = "";
+  ["hero","find","ai","team","eco","gov","witness","join"].forEach(id=>{
+    const el = document.getElementById(id);
+    if(el && el.getBoundingClientRect().top <= window.innerHeight*0.45) current = id;
+  });
+  dotLinks.forEach(a=>a.classList.toggle("on", a.getAttribute("href")==="#"+current));
+}, {passive:true});
+
+/* ---------- 啟動 ---------- */
+renderHero(); renderChips(); renderCards(); renderTeam(); renderEco(); renderBrief();
+</script>
+</body>
+</html>
